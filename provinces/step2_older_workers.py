@@ -63,7 +63,7 @@ def table(d, measure):
 
 def standardized(rate, pop, sex="Total"):
     """Age-standardized 55-69 rate for every place and year, using Canada's START-year weights."""
-    w = pop.loc[("Canada", sex, BANDS, START)].droplevel([0, 1, 3])
+    w = pd.Series({band: pop.loc[("Canada", sex, band, START)] for band in BANDS})
     w = w / w.sum()
     r = rate.xs(sex, level="sex").unstack("Age group")[BANDS]
     return (r * w[BANDS].values).sum(axis=1).unstack("REF_DATE")   # rows: places, columns: years
@@ -86,7 +86,7 @@ def main():
     chart2["gap_to_canada_start"] = std[START] - std.loc["Canada", START]
     chart2["gap_to_canada_latest"] = std[latest] - std.loc["Canada", latest]
     chart2.insert(0, "abbr", chart2.index.map(ABBR))
-    chart2.rename_axis("geo").to_csv(OUT / "chart2_data.csv")
+    chart2.rename_axis("geo").to_csv(OUT / "chart2_data.csv", float_format="%.6f")
 
     # every rate used, in one long table (standardized rows included)
     rows = [rate.xs(a, level="Age group", drop_level=False) for a in BANDS]
@@ -95,7 +95,7 @@ def main():
         s = standardized(rate, pop, sex).stack().rename("rate").reset_index()
         long = pd.concat([long, s.assign(sex=sex, **{"Age group": "55 to 69, standardized"})])
     long = long.rename(columns={"GEO": "geo", "Age group": "age", "REF_DATE": "year"})
-    long[["geo", "sex", "age", "year", "rate"]].to_csv(OUT / "older_worker_rates.csv", index=False)
+    long[["geo", "sex", "age", "year", "rate"]].to_csv(OUT / "older_worker_rates.csv", index=False, float_format="%.6f")
 
     # ---- Convergence: lower start -> bigger rise? (ten provinces) ---------------------------
     p = std.loc[PROVINCES]
@@ -113,7 +113,7 @@ def main():
     checks.append((f"Level in {START + 1}, change from {START + 2} to {latest}",
                    corr(p[START + 1], p[latest] - p[START + 2])))
     conv = pd.DataFrame(checks, columns=["check", "correlation"])
-    conv.to_csv(OUT / "convergence_checks.csv", index=False)
+    conv.to_csv(OUT / "convergence_checks.csv", index=False, float_format="%.6f")
 
     # ---- Room left -------------------------------------------------------------------------
     pop15 = pop.loc[("Canada", "Total", "15 years and over", latest)]
@@ -138,14 +138,14 @@ def main():
         used.append(f"{ABBR[geo]} {', '.join(short(b) for b in bands)}")
     room.append({"calculation": "Remaining gaps: provinces below the national rate raised to Canada's rate",
                  "points_added_to_canada_rate": 100 * gain / pop15, "detail": "; ".join(used)})
-    pd.DataFrame(room).to_csv(OUT / "room_left.csv", index=False)
+    pd.DataFrame(room).to_csv(OUT / "room_left.csv", index=False, float_format="%.6f")
 
     # ---- Labour market context --------------------------------------------------------------
     ctx = pd.DataFrame({
         "unemployment_rate": table(d, "Unemployment rate").xs(("Total", "15 years and over"), level=["sex", "Age group"]),
         "youth_participation_rate": rate.xs(("Total", "15 to 24 years"), level=["sex", "Age group"]),
     }).reset_index().rename(columns={"GEO": "geo", "REF_DATE": "year"})
-    ctx[ctx["year"] >= 2019].to_csv(OUT / "labour_market_context.csv", index=False)
+    ctx[ctx["year"] >= 2019].to_csv(OUT / "labour_market_context.csv", index=False, float_format="%.6f")
 
     save_info(latest_annual_year=latest)
     print(f"Step 2: standardized participation rate, ages 55-69 (%), {START} and {latest}")

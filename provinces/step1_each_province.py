@@ -38,12 +38,12 @@ def main():
             filled.append(r.filled.assign(geo=geo))
 
     chart1 = pd.DataFrame(totals)
-    chart1.to_csv(OUT / "chart1_data.csv", index=False)
+    chart1.to_csv(OUT / "chart1_data.csv", index=False, float_format="%.6f")
     pd.concat(by_year)[["geo", "step", "aging", "offset", "actual_change"]].to_csv(
-        OUT / "each_province_by_year.csv", index=False)
+        OUT / "each_province_by_year.csv", index=False, float_format="%.6f")
     pd.concat(by_group)[["geo", "sex", "age", "aging", "offset"]].to_csv(
-        OUT / "each_province_by_group.csv", index=False)
-    (pd.concat(filled) if filled else pd.DataFrame()).to_csv(OUT / "filled_values.csv", index=False)
+        OUT / "each_province_by_group.csv", index=False, float_format="%.6f")
+    (pd.concat(filled) if filled else pd.DataFrame()).to_csv(OUT / "filled_values.csv", index=False, float_format="%.6f")
 
     save_info(start=START, last_step=r.last_label,
               latest_month=str(load(MONTHLY, "Canada").index.max()))

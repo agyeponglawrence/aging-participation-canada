@@ -43,11 +43,12 @@ assert (chart1.aging + chart1.offset - chart1.actual_change).abs().max() < 0.1, 
 cells = read("province_by_age_by_year.csv")
 c3, c4 = read("chart3_data.csv", index_col=0), read("chart4_data.csv", index_col=0)
 for t in (c3, c4):
-    assert (t.drop(index="Canada (ten provinces)").sum() - t.loc["Canada (ten provinces)"]).abs().max() < 1e-12
+    assert (t.drop(index="Canada (ten provinces)").sum() - t.loc["Canada (ten provinces)"]).abs().max() < 1e-5
 totals = read("province_by_age_totals.csv", index_col=[0, 1])
 span = f"{START} to latest"
-assert abs(totals.loc["province", span].sum() - totals.loc["age group", span].sum()) < 1e-12
-assert abs(totals.loc["province", span].sum() - cells.offset.sum()) < 1e-12
+# (the CSVs are rounded to 6 decimals, hence the small tolerances; step 3 checks exactness in memory)
+assert abs(totals.loc["province", span].sum() - totals.loc["age group", span].sum()) < 1e-5
+assert abs(totals.loc["province", span].sum() - cells.offset.sum()) < 1e-3
 
 rates = read("older_worker_rates.csv")
 std = rates[rates.age == "55 to 69, standardized"]
@@ -203,7 +204,7 @@ for y in sorted(ctx.year.unique()):
 
 # ---- write ------------------------------------------------------------------------------
 key = pd.DataFrame(rows)
-key.drop(columns="decimals").to_csv(OUT / "key_numbers.csv", index=False)
+key.drop(columns="decimals").to_csv(OUT / "key_numbers.csv", index=False, float_format="%.6f")
 
 
 def show(value, decimals):

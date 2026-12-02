@@ -1,78 +1,78 @@
 geo,year,unemployment_rate,youth_participation_rate
-Alberta,2019,6.9,66.5
-Alberta,2020,11.4,61.7
-Alberta,2021,8.6,62.9
-Alberta,2022,5.8,64.6
-Alberta,2023,5.9,63.3
-Alberta,2024,7.0,64.0
-Alberta,2025,7.2,64.4
-British Columbia,2019,4.8,67.0
-British Columbia,2020,9.1,61.6
-British Columbia,2021,6.6,65.9
-British Columbia,2022,4.6,66.5
-British Columbia,2023,5.2,65.6
-British Columbia,2024,5.6,62.6
-British Columbia,2025,6.2,60.3
-Canada,2019,5.7,65.8
-Canada,2020,9.7,62.2
-Canada,2021,7.5,64.2
-Canada,2022,5.3,65.3
-Canada,2023,5.4,65.0
-Canada,2024,6.3,63.1
-Canada,2025,6.8,63.0
-Manitoba,2019,5.3,67.7
-Manitoba,2020,8.1,63.9
-Manitoba,2021,6.5,68.0
-Manitoba,2022,4.5,70.2
-Manitoba,2023,4.9,69.4
-Manitoba,2024,5.4,67.5
-Manitoba,2025,5.9,66.0
-New Brunswick,2019,8.2,67.1
-New Brunswick,2020,10.4,65.1
-New Brunswick,2021,9.3,68.6
-New Brunswick,2022,7.2,67.6
-New Brunswick,2023,6.6,66.8
-New Brunswick,2024,7.0,63.6
-New Brunswick,2025,7.1,63.5
-Newfoundland and Labrador,2019,12.2,61.1
-Newfoundland and Labrador,2020,14.3,60.0
-Newfoundland and Labrador,2021,13.0,62.9
-Newfoundland and Labrador,2022,11.3,62.9
-Newfoundland and Labrador,2023,9.9,60.5
-Newfoundland and Labrador,2024,10.0,61.5
-Newfoundland and Labrador,2025,10.1,61.2
-Nova Scotia,2019,7.5,69.9
-Nova Scotia,2020,9.9,65.4
-Nova Scotia,2021,8.6,69.4
-Nova Scotia,2022,6.6,68.5
-Nova Scotia,2023,6.4,66.2
-Nova Scotia,2024,6.5,65.2
-Nova Scotia,2025,6.6,65.2
-Ontario,2019,5.5,62.5
-Ontario,2020,9.8,58.7
-Ontario,2021,8.1,60.6
-Ontario,2022,5.6,62.6
-Ontario,2023,5.6,62.2
-Ontario,2024,7.0,59.7
-Ontario,2025,7.7,60.3
-Prince Edward Island,2019,9.0,71.1
-Prince Edward Island,2020,10.6,66.3
-Prince Edward Island,2021,9.8,68.6
-Prince Edward Island,2022,7.7,65.9
-Prince Edward Island,2023,7.2,67.5
-Prince Edward Island,2024,8.0,66.7
-Prince Edward Island,2025,8.0,68.5
-Quebec,2019,5.1,70.5
-Quebec,2020,8.9,68.8
-Quebec,2021,6.1,68.9
-Quebec,2022,4.3,68.8
-Quebec,2023,4.5,70.5
-Quebec,2024,5.3,68.6
-Quebec,2025,5.6,68.5
-Saskatchewan,2019,5.5,66.7
-Saskatchewan,2020,8.3,63.4
-Saskatchewan,2021,6.5,65.7
-Saskatchewan,2022,4.6,64.9
-Saskatchewan,2023,4.7,64.0
-Saskatchewan,2024,5.4,63.5
-Saskatchewan,2025,5.2,63.3
+Alberta,2019,6.900000,66.500000
+Alberta,2020,11.400000,61.700000
+Alberta,2021,8.600000,62.900000
+Alberta,2022,5.800000,64.600000
+Alberta,2023,5.900000,63.300000
+Alberta,2024,7.000000,64.000000
+Alberta,2025,7.200000,64.400000
+British Columbia,2019,4.800000,67.000000
+British Columbia,2020,9.100000,61.600000
+British Columbia,2021,6.600000,65.900000
+British Columbia,2022,4.600000,66.500000
+British Columbia,2023,5.200000,65.600000
+British Columbia,2024,5.600000,62.600000
+British Columbia,2025,6.200000,60.300000
+Canada,2019,5.700000,65.800000
+Canada,2020,9.700000,62.200000
+Canada,2021,7.500000,64.200000
+Canada,2022,5.300000,65.300000
+Canada,2023,5.400000,65.000000
+Canada,2024,6.300000,63.100000
+Canada,2025,6.800000,63.000000
+Manitoba,2019,5.300000,67.700000
+Manitoba,2020,8.100000,63.900000
+Manitoba,2021,6.500000,68.000000
+Manitoba,2022,4.500000,70.200000
+Manitoba,2023,4.900000,69.400000
+Manitoba,2024,5.400000,67.500000
+Manitoba,2025,5.900000,66.000000
+New Brunswick,2019,8.200000,67.100000
+New Brunswick,2020,10.400000,65.100000
+New Brunswick,2021,9.300000,68.600000
+New Brunswick,2022,7.200000,67.600000
+New Brunswick,2023,6.600000,66.800000
+New Brunswick,2024,7.000000,63.600000
+New Brunswick,2025,7.100000,63.500000
+Newfoundland and Labrador,2019,12.200000,61.100000
+Newfoundland and Labrador,2020,14.300000,60.000000
+Newfoundland and Labrador,2021,13.000000,62.900000
+Newfoundland and Labrador,2022,11.300000,62.900000
+Newfoundland and Labrador,2023,9.900000,60.500000
+Newfoundland and Labrador,2024,10.000000,61.500000
+Newfoundland and Labrador,2025,10.100000,61.200000
+Nova Scotia,2019,7.500000,69.900000
+Nova Scotia,2020,9.900000,65.400000
+Nova Scotia,2021,8.600000,69.400000
+Nova Scotia,2022,6.600000,68.500000
+Nova Scotia,2023,6.400000,66.200000
+Nova Scotia,2024,6.500000,65.200000
+Nova Scotia,2025,6.600000,65.200000
+Ontario,2019,5.500000,62.500000
+Ontario,2020,9.800000,58.700000
+Ontario,2021,8.100000,60.600000
+Ontario,2022,5.600000,62.600000
+Ontario,2023,5.600000,62.200000
+Ontario,2024,7.000000,59.700000
+Ontario,2025,7.700000,60.300000
+Prince Edward Island,2019,9.000000,71.100000
+Prince Edward Island,2020,10.600000,66.300000
+Prince Edward Island,2021,9.800000,68.600000
+Prince Edward Island,2022,7.700000,65.900000
+Prince Edward Island,2023,7.200000,67.500000
+Prince Edward Island,2024,8.000000,66.700000
+Prince Edward Island,2025,8.000000,68.500000
+Quebec,2019,5.100000,70.500000
+Quebec,2020,8.900000,68.800000
+Quebec,2021,6.100000,68.900000
+Quebec,2022,4.300000,68.800000
+Quebec,2023,4.500000,70.500000
+Quebec,2024,5.300000,68.600000
+Quebec,2025,5.600000,68.500000
+Saskatchewan,2019,5.500000,66.700000
+Saskatchewan,2020,8.300000,63.400000
+Saskatchewan,2021,6.500000,65.700000
+Saskatchewan,2022,4.600000,64.900000
+Saskatchewan,2023,4.700000,64.000000
+Saskatchewan,2024,5.400000,63.500000
+Saskatchewan,2025,5.200000,63.300000

@@ -61,7 +61,7 @@ def main():
         res.index.names = ["province", "age"]
         rows.append(res.reset_index().assign(step=label, period=period_of(label)))
     cells = pd.concat(rows)[["step", "period", "province", "age", "aging", "offset"]]
-    cells.to_csv(OUT / "province_by_age_by_year.csv", index=False)
+    cells.to_csv(OUT / "province_by_age_by_year.csv", index=False, float_format="%.6f")
 
     # how many yearly steps each period has (the last period includes the year-to-date step)
     n_steps = cells.drop_duplicates("step").groupby("period").size()
@@ -74,8 +74,8 @@ def main():
         t.loc["Canada (ten provinces)"] = t.sum()
         return t
 
-    per_year("province", PROVINCE_GROUPS).to_csv(OUT / "chart3_data.csv")
-    per_year("age", AGE_GROUPS).to_csv(OUT / "chart4_data.csv")
+    per_year("province", PROVINCE_GROUPS).to_csv(OUT / "chart3_data.csv", float_format="%.6f")
+    per_year("age", AGE_GROUPS).to_csv(OUT / "chart4_data.csv", float_format="%.6f")
 
     # totals (not per year), whole span and by period, for provinces and for age groups
     by_prov = cells.pivot_table(index="province", columns="period", values="offset", aggfunc="sum")[list(PERIODS)]
@@ -86,14 +86,14 @@ def main():
     by_age[f"{START} to latest"] = by_age.sum(axis=1)
     totals = pd.concat([by_prov.loc[PROVINCES], by_age.loc[list(AGE_GROUPS)]], keys=["province", "age group"])
     totals.loc[("total", "Canada (ten provinces)"), :] = by_prov.sum()
-    totals.rename_axis(["split", "name"]).to_csv(OUT / "province_by_age_totals.csv")
+    totals.rename_axis(["split", "name"]).to_csv(OUT / "province_by_age_totals.csv", float_format="%.6f")
 
     # population shares, averaged over the annual averages START..last full year
     pop = monthly["Population"].T.groupby(level=0).sum().T
     annual = pop.groupby(pop.index.year).mean()
     full_years = annual.loc[START:int(pairs[-2][0]) if "YTD" in last_label else None]
     shares = full_years.div(full_years.sum(axis=1), axis=0).mean()[PROVINCES]
-    shares.rename("average_share_of_15plus_population").to_csv(OUT / "population_shares.csv")
+    shares.rename("average_share_of_15plus_population").to_csv(OUT / "population_shares.csv", float_format="%.6f")
 
     print(f"Step 3: Canada's offset by province, points ({START} to {last_label})")
     print(totals.loc["province"].round(2).to_string())

@@ -1,193 +1,193 @@
 section,number,value,unit,from
-Chart 1: each province's own decomposition,Canada: aging,-4.11,points,chart1_data.csv
-Chart 1: each province's own decomposition,Canada: offset,2.2,points,chart1_data.csv
-Chart 1: each province's own decomposition,Canada: actual change,-1.92,points,chart1_data.csv
-Chart 1: each province's own decomposition,Newfoundland and Labrador: aging,-8.09,points,chart1_data.csv
-Chart 1: each province's own decomposition,Newfoundland and Labrador: offset,4.3,points,chart1_data.csv
-Chart 1: each province's own decomposition,Newfoundland and Labrador: actual change,-3.78,points,chart1_data.csv
-Chart 1: each province's own decomposition,Prince Edward Island: aging,-3.67,points,chart1_data.csv
-Chart 1: each province's own decomposition,Prince Edward Island: offset,1.32,points,chart1_data.csv
-Chart 1: each province's own decomposition,Prince Edward Island: actual change,-2.34,points,chart1_data.csv
-Chart 1: each province's own decomposition,Nova Scotia: aging,-4.93,points,chart1_data.csv
-Chart 1: each province's own decomposition,Nova Scotia: offset,2.46,points,chart1_data.csv
-Chart 1: each province's own decomposition,Nova Scotia: actual change,-2.48,points,chart1_data.csv
-Chart 1: each province's own decomposition,New Brunswick: aging,-6.14,points,chart1_data.csv
-Chart 1: each province's own decomposition,New Brunswick: offset,3.03,points,chart1_data.csv
-Chart 1: each province's own decomposition,New Brunswick: actual change,-3.12,points,chart1_data.csv
-Chart 1: each province's own decomposition,Quebec: aging,-5.66,points,chart1_data.csv
-Chart 1: each province's own decomposition,Quebec: offset,4.67,points,chart1_data.csv
-Chart 1: each province's own decomposition,Quebec: actual change,-1.0,points,chart1_data.csv
-Chart 1: each province's own decomposition,Ontario: aging,-3.52,points,chart1_data.csv
-Chart 1: each province's own decomposition,Ontario: offset,1.45,points,chart1_data.csv
-Chart 1: each province's own decomposition,Ontario: actual change,-2.06,points,chart1_data.csv
-Chart 1: each province's own decomposition,Manitoba: aging,-2.3,points,chart1_data.csv
-Chart 1: each province's own decomposition,Manitoba: offset,-0.39,points,chart1_data.csv
-Chart 1: each province's own decomposition,Manitoba: actual change,-2.68,points,chart1_data.csv
-Chart 1: each province's own decomposition,Saskatchewan: aging,-2.6,points,chart1_data.csv
-Chart 1: each province's own decomposition,Saskatchewan: offset,-0.33,points,chart1_data.csv
-Chart 1: each province's own decomposition,Saskatchewan: actual change,-2.94,points,chart1_data.csv
-Chart 1: each province's own decomposition,Alberta: aging,-4.03,points,chart1_data.csv
-Chart 1: each province's own decomposition,Alberta: offset,-0.72,points,chart1_data.csv
-Chart 1: each province's own decomposition,Alberta: actual change,-4.75,points,chart1_data.csv
-Chart 1: each province's own decomposition,British Columbia: aging,-3.62,points,chart1_data.csv
-Chart 1: each province's own decomposition,British Columbia: offset,3.11,points,chart1_data.csv
-Chart 1: each province's own decomposition,British Columbia: actual change,-0.51,points,chart1_data.csv
-Chart 1: each province's own decomposition,Smallest aging drag (Manitoba),-2.3,points,chart1_data.csv
-Chart 1: each province's own decomposition,Largest aging drag (Newfoundland and Labrador),-8.09,points,chart1_data.csv
-Chart 1: each province's own decomposition,Largest offset (Quebec),4.67,points,chart1_data.csv
-Chart 1: each province's own decomposition,Smallest offset (Alberta),-0.72,points,chart1_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Lowest in 2011 (Newfoundland and Labrador),44.1,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Highest in 2011 (Alberta),62.1,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Lowest in 2025 (Newfoundland and Labrador),52.2,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Highest in 2025 (Saskatchewan),61.5,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Canada: 2011 rate,52.3,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Canada: 2025 rate,58.7,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Canada: change,6.4,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Newfoundland and Labrador: 2011 rate,44.1,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Newfoundland and Labrador: 2025 rate,52.2,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Newfoundland and Labrador: change,8.1,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Prince Edward Island: 2011 rate,57.4,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Prince Edward Island: 2025 rate,60.5,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Prince Edward Island: change,3.1,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Nova Scotia: 2011 rate,49.7,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Nova Scotia: 2025 rate,54.7,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Nova Scotia: change,5.1,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",New Brunswick: 2011 rate,48.0,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",New Brunswick: 2025 rate,54.4,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",New Brunswick: change,6.5,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Quebec: 2011 rate,46.5,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Quebec: 2025 rate,58.7,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Quebec: change,12.2,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Ontario: 2011 rate,53.5,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Ontario: 2025 rate,59.1,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Ontario: change,5.6,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Manitoba: 2011 rate,57.6,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Manitoba: 2025 rate,57.8,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Manitoba: change,0.1,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Saskatchewan: 2011 rate,61.1,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Saskatchewan: 2025 rate,61.5,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Saskatchewan: change,0.3,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Alberta: 2011 rate,62.1,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Alberta: 2025 rate,60.1,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Alberta: change,-2.1,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",British Columbia: 2011 rate,52.3,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",British Columbia: 2025 rate,58.9,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",British Columbia: change,6.6,points,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Quebec: share of its 2011 gap to Canada closed by 2025,99.0,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Newfoundland and Labrador: share of its 2011 gap to Canada closed by 2025,21.0,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",New Brunswick: share of its 2011 gap to Canada closed by 2025,1.0,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Nova Scotia: share of its 2011 gap to Canada closed by 2025,-52.0,%,chart2_data.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Saskatchewan's lead over Canada, 2011",8.8,points,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Saskatchewan's lead over Canada, 2019",5.4,points,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Saskatchewan's lead over Canada, 2025",2.7,points,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: standardized rate, 2023",58.5,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Ontario: standardized rate, 2023",59.1,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: standardized rate, 2023",57.7,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: standardized rate, 2024",58.7,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Ontario: standardized rate, 2024",58.9,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: standardized rate, 2024",58.0,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: standardized rate, 2025",58.7,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Ontario: standardized rate, 2025",59.1,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: standardized rate, 2025",58.7,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: Standardized 55-69, total (main result)",-0.9,,convergence_checks.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: Standardized 55-69, men",-0.89,,convergence_checks.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: Standardized 55-69, women",-0.9,,convergence_checks.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: 55 to 59 years, total",-0.84,,convergence_checks.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: 60 to 64 years, total",-0.86,,convergence_checks.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: 65 to 69 years, total",-0.95,,convergence_checks.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Correlation: Three-year averages (2011-2013 vs 2023-2025),-0.84,,convergence_checks.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: Level in 2012, change from 2013 to 2025",-0.88,,convergence_checks.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: women 55 to 59 years, 2011",63.2,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: women 55 to 59 years, 2025",77.3,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: women 55 to 59 years, 2025",73.3,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: men 60 to 64 years, 2011",50.8,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: men 60 to 64 years, 2025",65.5,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: men 60 to 64 years, 2025",64.8,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: total 65 to 69 years, 2011",16.9,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: total 65 to 69 years, 2025",27.5,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: total 65 to 69 years, 2025",30.1,%,older_worker_rates.csv
-"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Province with the highest rate for women 55-59 in 2025: Quebec,77.3,%,older_worker_rates.csv
-Charts 3 and 4: Canada's offset split by province and age group,"National offset, province x age version",2.17,points,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,"National offset since 2024, province x age version",-0.41,points,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,"National offset, national-only version (for comparison)",2.2,points,chart1_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Quebec: contribution, whole span",1.07,points,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,Quebec: share of the national offset,49.0,%,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ontario: contribution, whole span",0.57,points,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,Ontario: share of the national offset,26.0,%,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,"British Columbia: contribution, whole span",0.43,points,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,British Columbia: share of the national offset,20.0,%,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,Quebec: average share of the 15+ population,23.0,%,population_shares.csv
-Charts 3 and 4: Canada's offset split by province and age group,Ontario: average share of the 15+ population,39.0,%,population_shares.csv
-Charts 3 and 4: Canada's offset split by province and age group,British Columbia: average share of the 15+ population,14.0,%,population_shares.csv
-Charts 3 and 4: Canada's offset split by province and age group,Quebec: contribution from ages 55-69,0.65,points,province_by_age_by_year.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 55-69: contribution, whole span",1.49,points,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,Ages 55-69: share of the national offset,69.0,%,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Provinces below Canada in 2011 (NL, NS, NB, QC): share of the offset",58.0,%,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,Quebec + British Columbia: share of the 2011-19 offset,74.0,%,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,Ontario: contribution since 2024,-0.27,points,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,Ontario: share of the offset since 2024,66.0,%,province_by_age_totals.csv
-Charts 3 and 4: Canada's offset split by province and age group,"National offset per year, 2011-19",0.22,points,chart3_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"National offset per year, 2020-23",0.21,points,chart3_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"National offset per year, Since 2024",-0.14,points,chart3_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Quebec,36.0,%,chart3_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ontario,37.0,%,chart3_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: British Columbia,24.0,%,chart3_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Atlantic provinces,3.0,%,chart3_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Prairie provinces,-0.0,%,chart3_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ages 15-24,28.0,%,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ages 25-54,37.0,%,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ages 55-69,26.0,%,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ages 70+,9.0,%,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: under 55,65.0,%,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 15-24: offset per year, 2011-19",-0.01,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 15-24: offset per year, 2020-23",-0.02,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 15-24: offset per year, Since 2024",-0.11,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 25-54: offset per year, 2011-19",0.07,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 25-54: offset per year, 2020-23",0.15,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 25-54: offset per year, Since 2024",-0.06,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 55-69: offset per year, 2011-19",0.13,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 55-69: offset per year, 2020-23",0.08,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 55-69: offset per year, Since 2024",0.04,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 70+: offset per year, 2011-19",0.03,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 70+: offset per year, 2020-23",0.0,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,"Ages 70+: offset per year, Since 2024",0.0,points,chart4_data.csv
-Charts 3 and 4: Canada's offset split by province and age group,2024 alone: national offset,-0.35,points,province_by_age_by_year.csv
-Charts 3 and 4: Canada's offset split by province and age group,2024 alone: ages 15-24,-0.3,points,province_by_age_by_year.csv
-Charts 3 and 4: Canada's offset split by province and age group,2024 alone: ages 15-24 in Ontario,-0.17,points,province_by_age_by_year.csv
-Charts 3 and 4: Canada's offset split by province and age group,Quebec: share of its own slowdown from people under 55,56.0,%,province_by_age_by_year.csv
-Charts 3 and 4: Canada's offset split by province and age group,Ontario: share of its own slowdown from people under 55,69.0,%,province_by_age_by_year.csv
-Charts 3 and 4: Canada's offset split by province and age group,British Columbia: share of its own slowdown from people under 55,89.0,%,province_by_age_by_year.csv
-Charts 3 and 4: Canada's offset split by province and age group,Quebec: share of the ages 55-69 slowdown,47.0,%,province_by_age_by_year.csv
-Charts 3 and 4: Canada's offset split by province and age group,Ontario: share of the ages 55-69 slowdown,35.0,%,province_by_age_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)","Ontario: offset per year, 2011-19",0.11,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",Ontario: offset since 2024 (sum),-0.68,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)","Quebec: offset per year, 2011-19",0.42,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",Quebec: offset since 2024 (sum),-0.39,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)","British Columbia: offset per year, 2011-19",0.45,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",British Columbia: offset since 2024 (sum),-0.52,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)","Canada: offset per year, 2011-19",0.22,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",Canada: offset since 2024 (sum),-0.4,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",Ontario: offset in 2022,0.45,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",Ontario: offset in 2023,0.3,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)","Canada: aging drag per year, 2012-2023 average",-0.3,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",Canada: aging drag in the latest step (2026 YTD (Jan-Oct)),-0.36,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",Canada: offset in 2024,-0.35,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",Canada: offset in 2025,-0.03,points,each_province_by_year.csv
-"Own-province offsets (each province's own rate, from step 1)",Canada: offset in 2026 YTD (Jan-Oct),-0.01,points,each_province_by_year.csv
-Room left and labour market context,"Best province rate in each sex and age group, applied to Canada",0.93,points,room_left.csv
-Room left and labour market context,"Second-best province rate in each sex and age group, applied to Canada",0.52,points,room_left.csv
-Room left and labour market context,Remaining gaps: provinces below the national rate raised to Canada's rate,0.11,points,room_left.csv
-Room left and labour market context,"Canada: unemployment rate, 2019",5.7,%,labour_market_context.csv
-Room left and labour market context,"Canada: participation rate ages 15-24, 2019",65.8,%,labour_market_context.csv
-Room left and labour market context,"Canada: unemployment rate, 2020",9.7,%,labour_market_context.csv
-Room left and labour market context,"Canada: participation rate ages 15-24, 2020",62.2,%,labour_market_context.csv
-Room left and labour market context,"Canada: unemployment rate, 2021",7.5,%,labour_market_context.csv
-Room left and labour market context,"Canada: participation rate ages 15-24, 2021",64.2,%,labour_market_context.csv
-Room left and labour market context,"Canada: unemployment rate, 2022",5.3,%,labour_market_context.csv
-Room left and labour market context,"Canada: participation rate ages 15-24, 2022",65.3,%,labour_market_context.csv
-Room left and labour market context,"Canada: unemployment rate, 2023",5.4,%,labour_market_context.csv
-Room left and labour market context,"Canada: participation rate ages 15-24, 2023",65.0,%,labour_market_context.csv
-Room left and labour market context,"Canada: unemployment rate, 2024",6.3,%,labour_market_context.csv
-Room left and labour market context,"Canada: participation rate ages 15-24, 2024",63.1,%,labour_market_context.csv
-Room left and labour market context,"Canada: unemployment rate, 2025",6.8,%,labour_market_context.csv
-Room left and labour market context,"Canada: participation rate ages 15-24, 2025",63.0,%,labour_market_context.csv
+Chart 1: each province's own decomposition,Canada: aging,-4.110000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Canada: offset,2.200000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Canada: actual change,-1.920000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Newfoundland and Labrador: aging,-8.090000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Newfoundland and Labrador: offset,4.300000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Newfoundland and Labrador: actual change,-3.780000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Prince Edward Island: aging,-3.670000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Prince Edward Island: offset,1.320000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Prince Edward Island: actual change,-2.340000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Nova Scotia: aging,-4.930000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Nova Scotia: offset,2.460000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Nova Scotia: actual change,-2.480000,points,chart1_data.csv
+Chart 1: each province's own decomposition,New Brunswick: aging,-6.140000,points,chart1_data.csv
+Chart 1: each province's own decomposition,New Brunswick: offset,3.030000,points,chart1_data.csv
+Chart 1: each province's own decomposition,New Brunswick: actual change,-3.120000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Quebec: aging,-5.660000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Quebec: offset,4.670000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Quebec: actual change,-1.000000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Ontario: aging,-3.520000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Ontario: offset,1.450000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Ontario: actual change,-2.060000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Manitoba: aging,-2.300000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Manitoba: offset,-0.390000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Manitoba: actual change,-2.680000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Saskatchewan: aging,-2.600000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Saskatchewan: offset,-0.330000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Saskatchewan: actual change,-2.940000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Alberta: aging,-4.030000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Alberta: offset,-0.720000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Alberta: actual change,-4.750000,points,chart1_data.csv
+Chart 1: each province's own decomposition,British Columbia: aging,-3.620000,points,chart1_data.csv
+Chart 1: each province's own decomposition,British Columbia: offset,3.110000,points,chart1_data.csv
+Chart 1: each province's own decomposition,British Columbia: actual change,-0.510000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Smallest aging drag (Manitoba),-2.300000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Largest aging drag (Newfoundland and Labrador),-8.090000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Largest offset (Quebec),4.670000,points,chart1_data.csv
+Chart 1: each province's own decomposition,Smallest offset (Alberta),-0.720000,points,chart1_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Lowest in 2011 (Newfoundland and Labrador),44.100000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Highest in 2011 (Alberta),62.100000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Lowest in 2025 (Newfoundland and Labrador),52.200000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Highest in 2025 (Saskatchewan),61.500000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Canada: 2011 rate,52.300000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Canada: 2025 rate,58.700000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Canada: change,6.400000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Newfoundland and Labrador: 2011 rate,44.100000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Newfoundland and Labrador: 2025 rate,52.200000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Newfoundland and Labrador: change,8.100000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Prince Edward Island: 2011 rate,57.400000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Prince Edward Island: 2025 rate,60.500000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Prince Edward Island: change,3.100000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Nova Scotia: 2011 rate,49.700000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Nova Scotia: 2025 rate,54.700000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Nova Scotia: change,5.100000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",New Brunswick: 2011 rate,48.000000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",New Brunswick: 2025 rate,54.400000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",New Brunswick: change,6.500000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Quebec: 2011 rate,46.500000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Quebec: 2025 rate,58.700000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Quebec: change,12.200000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Ontario: 2011 rate,53.500000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Ontario: 2025 rate,59.100000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Ontario: change,5.600000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Manitoba: 2011 rate,57.600000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Manitoba: 2025 rate,57.800000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Manitoba: change,0.100000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Saskatchewan: 2011 rate,61.100000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Saskatchewan: 2025 rate,61.500000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Saskatchewan: change,0.300000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Alberta: 2011 rate,62.100000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Alberta: 2025 rate,60.100000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Alberta: change,-2.100000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",British Columbia: 2011 rate,52.300000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",British Columbia: 2025 rate,58.900000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",British Columbia: change,6.600000,points,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Quebec: share of its 2011 gap to Canada closed by 2025,99.000000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Newfoundland and Labrador: share of its 2011 gap to Canada closed by 2025,21.000000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",New Brunswick: share of its 2011 gap to Canada closed by 2025,1.000000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Nova Scotia: share of its 2011 gap to Canada closed by 2025,-52.000000,%,chart2_data.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Saskatchewan's lead over Canada, 2011",8.800000,points,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Saskatchewan's lead over Canada, 2019",5.400000,points,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Saskatchewan's lead over Canada, 2025",2.700000,points,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: standardized rate, 2023",58.500000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Ontario: standardized rate, 2023",59.100000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: standardized rate, 2023",57.700000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: standardized rate, 2024",58.700000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Ontario: standardized rate, 2024",58.900000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: standardized rate, 2024",58.000000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: standardized rate, 2025",58.700000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Ontario: standardized rate, 2025",59.100000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: standardized rate, 2025",58.700000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: Standardized 55-69, total (main result)",-0.900000,,convergence_checks.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: Standardized 55-69, men",-0.890000,,convergence_checks.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: Standardized 55-69, women",-0.900000,,convergence_checks.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: 55 to 59 years, total",-0.840000,,convergence_checks.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: 60 to 64 years, total",-0.860000,,convergence_checks.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: 65 to 69 years, total",-0.950000,,convergence_checks.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Correlation: Three-year averages (2011-2013 vs 2023-2025),-0.840000,,convergence_checks.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Correlation: Level in 2012, change from 2013 to 2025",-0.880000,,convergence_checks.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: women 55 to 59 years, 2011",63.200000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: women 55 to 59 years, 2025",77.300000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: women 55 to 59 years, 2025",73.300000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: men 60 to 64 years, 2011",50.800000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: men 60 to 64 years, 2025",65.500000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: men 60 to 64 years, 2025",64.800000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: total 65 to 69 years, 2011",16.900000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Quebec: total 65 to 69 years, 2025",27.500000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)","Canada: total 65 to 69 years, 2025",30.100000,%,older_worker_rates.csv
+"Chart 2: older workers (standardized 55-69 rate, 2011 vs 2025)",Province with the highest rate for women 55-59 in 2025: Quebec,77.300000,%,older_worker_rates.csv
+Charts 3 and 4: Canada's offset split by province and age group,"National offset, province x age version",2.170000,points,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,"National offset since 2024, province x age version",-0.410000,points,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,"National offset, national-only version (for comparison)",2.200000,points,chart1_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Quebec: contribution, whole span",1.070000,points,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,Quebec: share of the national offset,49.000000,%,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ontario: contribution, whole span",0.570000,points,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,Ontario: share of the national offset,26.000000,%,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,"British Columbia: contribution, whole span",0.430000,points,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,British Columbia: share of the national offset,20.000000,%,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,Quebec: average share of the 15+ population,23.000000,%,population_shares.csv
+Charts 3 and 4: Canada's offset split by province and age group,Ontario: average share of the 15+ population,39.000000,%,population_shares.csv
+Charts 3 and 4: Canada's offset split by province and age group,British Columbia: average share of the 15+ population,14.000000,%,population_shares.csv
+Charts 3 and 4: Canada's offset split by province and age group,Quebec: contribution from ages 55-69,0.650000,points,province_by_age_by_year.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 55-69: contribution, whole span",1.490000,points,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,Ages 55-69: share of the national offset,69.000000,%,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Provinces below Canada in 2011 (NL, NS, NB, QC): share of the offset",58.000000,%,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,Quebec + British Columbia: share of the 2011-19 offset,74.000000,%,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,Ontario: contribution since 2024,-0.270000,points,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,Ontario: share of the offset since 2024,66.000000,%,province_by_age_totals.csv
+Charts 3 and 4: Canada's offset split by province and age group,"National offset per year, 2011-19",0.220000,points,chart3_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"National offset per year, 2020-23",0.210000,points,chart3_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"National offset per year, Since 2024",-0.140000,points,chart3_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Quebec,36.000000,%,chart3_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ontario,37.000000,%,chart3_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: British Columbia,24.000000,%,chart3_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Atlantic provinces,3.000000,%,chart3_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Prairie provinces,-0.000000,%,chart3_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ages 15-24,28.000000,%,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ages 25-54,37.000000,%,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ages 55-69,26.000000,%,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: Ages 70+,9.000000,%,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,Share of the slowdown: under 55,65.000000,%,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 15-24: offset per year, 2011-19",-0.010000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 15-24: offset per year, 2020-23",-0.020000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 15-24: offset per year, Since 2024",-0.110000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 25-54: offset per year, 2011-19",0.070000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 25-54: offset per year, 2020-23",0.150000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 25-54: offset per year, Since 2024",-0.060000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 55-69: offset per year, 2011-19",0.130000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 55-69: offset per year, 2020-23",0.080000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 55-69: offset per year, Since 2024",0.040000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 70+: offset per year, 2011-19",0.030000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 70+: offset per year, 2020-23",0.000000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,"Ages 70+: offset per year, Since 2024",0.000000,points,chart4_data.csv
+Charts 3 and 4: Canada's offset split by province and age group,2024 alone: national offset,-0.350000,points,province_by_age_by_year.csv
+Charts 3 and 4: Canada's offset split by province and age group,2024 alone: ages 15-24,-0.300000,points,province_by_age_by_year.csv
+Charts 3 and 4: Canada's offset split by province and age group,2024 alone: ages 15-24 in Ontario,-0.170000,points,province_by_age_by_year.csv
+Charts 3 and 4: Canada's offset split by province and age group,Quebec: share of its own slowdown from people under 55,56.000000,%,province_by_age_by_year.csv
+Charts 3 and 4: Canada's offset split by province and age group,Ontario: share of its own slowdown from people under 55,69.000000,%,province_by_age_by_year.csv
+Charts 3 and 4: Canada's offset split by province and age group,British Columbia: share of its own slowdown from people under 55,89.000000,%,province_by_age_by_year.csv
+Charts 3 and 4: Canada's offset split by province and age group,Quebec: share of the ages 55-69 slowdown,47.000000,%,province_by_age_by_year.csv
+Charts 3 and 4: Canada's offset split by province and age group,Ontario: share of the ages 55-69 slowdown,35.000000,%,province_by_age_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)","Ontario: offset per year, 2011-19",0.110000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",Ontario: offset since 2024 (sum),-0.680000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)","Quebec: offset per year, 2011-19",0.420000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",Quebec: offset since 2024 (sum),-0.390000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)","British Columbia: offset per year, 2011-19",0.450000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",British Columbia: offset since 2024 (sum),-0.520000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)","Canada: offset per year, 2011-19",0.220000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",Canada: offset since 2024 (sum),-0.400000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",Ontario: offset in 2022,0.450000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",Ontario: offset in 2023,0.300000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)","Canada: aging drag per year, 2012-2023 average",-0.300000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",Canada: aging drag in the latest step (2026 YTD (Jan-Oct)),-0.360000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",Canada: offset in 2024,-0.350000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",Canada: offset in 2025,-0.030000,points,each_province_by_year.csv
+"Own-province offsets (each province's own rate, from step 1)",Canada: offset in 2026 YTD (Jan-Oct),-0.010000,points,each_province_by_year.csv
+Room left and labour market context,"Best province rate in each sex and age group, applied to Canada",0.930000,points,room_left.csv
+Room left and labour market context,"Second-best province rate in each sex and age group, applied to Canada",0.520000,points,room_left.csv
+Room left and labour market context,Remaining gaps: provinces below the national rate raised to Canada's rate,0.110000,points,room_left.csv
+Room left and labour market context,"Canada: unemployment rate, 2019",5.700000,%,labour_market_context.csv
+Room left and labour market context,"Canada: participation rate ages 15-24, 2019",65.800000,%,labour_market_context.csv
+Room left and labour market context,"Canada: unemployment rate, 2020",9.700000,%,labour_market_context.csv
+Room left and labour market context,"Canada: participation rate ages 15-24, 2020",62.200000,%,labour_market_context.csv
+Room left and labour market context,"Canada: unemployment rate, 2021",7.500000,%,labour_market_context.csv
+Room left and labour market context,"Canada: participation rate ages 15-24, 2021",64.200000,%,labour_market_context.csv
+Room left and labour market context,"Canada: unemployment rate, 2022",5.300000,%,labour_market_context.csv
+Room left and labour market context,"Canada: participation rate ages 15-24, 2022",65.300000,%,labour_market_context.csv
+Room left and labour market context,"Canada: unemployment rate, 2023",5.400000,%,labour_market_context.csv
+Room left and labour market context,"Canada: participation rate ages 15-24, 2023",65.000000,%,labour_market_context.csv
+Room left and labour market context,"Canada: unemployment rate, 2024",6.300000,%,labour_market_context.csv
+Room left and labour market context,"Canada: participation rate ages 15-24, 2024",63.100000,%,labour_market_context.csv
+Room left and labour market context,"Canada: unemployment rate, 2025",6.800000,%,labour_market_context.csv
+Room left and labour market context,"Canada: participation rate ages 15-24, 2025",63.000000,%,labour_market_context.csv
