@@ -1,0 +1,78 @@
+geo,year,unemployment_rate,youth_participation_rate
+Alberta,2019,6.9,66.5
+Alberta,2020,11.4,61.7
+Alberta,2021,8.6,62.9
+Alberta,2022,5.8,64.6
+Alberta,2023,5.9,63.3
+Alberta,2024,7.0,64.0
+Alberta,2025,7.2,64.4
+British Columbia,2019,4.8,67.0
+British Columbia,2020,9.1,61.6
+British Columbia,2021,6.6,65.9
+British Columbia,2022,4.6,66.5
+British Columbia,2023,5.2,65.6
+British Columbia,2024,5.6,62.6
+British Columbia,2025,6.2,60.3
+Canada,2019,5.7,65.8
+Canada,2020,9.7,62.2
+Canada,2021,7.5,64.2
+Canada,2022,5.3,65.3
+Canada,2023,5.4,65.0
+Canada,2024,6.3,63.1
+Canada,2025,6.8,63.0
+Manitoba,2019,5.3,67.7
+Manitoba,2020,8.1,63.9
+Manitoba,2021,6.5,68.0
+Manitoba,2022,4.5,70.2
+Manitoba,2023,4.9,69.4
+Manitoba,2024,5.4,67.5
+Manitoba,2025,5.9,66.0
+New Brunswick,2019,8.2,67.1
+New Brunswick,2020,10.4,65.1
+New Brunswick,2021,9.3,68.6
+New Brunswick,2022,7.2,67.6
+New Brunswick,2023,6.6,66.8
+New Brunswick,2024,7.0,63.6
+New Brunswick,2025,7.1,63.5
+Newfoundland and Labrador,2019,12.2,61.1
+Newfoundland and Labrador,2020,14.3,60.0
+Newfoundland and Labrador,2021,13.0,62.9
+Newfoundland and Labrador,2022,11.3,62.9
+Newfoundland and Labrador,2023,9.9,60.5
+Newfoundland and Labrador,2024,10.0,61.5
+Newfoundland and Labrador,2025,10.1,61.2
+Nova Scotia,2019,7.5,69.9
+Nova Scotia,2020,9.9,65.4
+Nova Scotia,2021,8.6,69.4
+Nova Scotia,2022,6.6,68.5
+Nova Scotia,2023,6.4,66.2
+Nova Scotia,2024,6.5,65.2
+Nova Scotia,2025,6.6,65.2
+Ontario,2019,5.5,62.5
+Ontario,2020,9.8,58.7
+Ontario,2021,8.1,60.6
+Ontario,2022,5.6,62.6
+Ontario,2023,5.6,62.2
+Ontario,2024,7.0,59.7
+Ontario,2025,7.7,60.3
+Prince Edward Island,2019,9.0,71.1
+Prince Edward Island,2020,10.6,66.3
+Prince Edward Island,2021,9.8,68.6
+Prince Edward Island,2022,7.7,65.9
+Prince Edward Island,2023,7.2,67.5
+Prince Edward Island,2024,8.0,66.7
+Prince Edward Island,2025,8.0,68.5
+Quebec,2019,5.1,70.5
+Quebec,2020,8.9,68.8
+Quebec,2021,6.1,68.9
+Quebec,2022,4.3,68.8
+Quebec,2023,4.5,70.5
+Quebec,2024,5.3,68.6
+Quebec,2025,5.6,68.5
+Saskatchewan,2019,5.5,66.7
+Saskatchewan,2020,8.3,63.4
+Saskatchewan,2021,6.5,65.7
+Saskatchewan,2022,4.6,64.9
+Saskatchewan,2023,4.7,64.0
+Saskatchewan,2024,5.4,63.5
+Saskatchewan,2025,5.2,63.3

@@ -12,6 +12,20 @@ The judgment calls behind this analysis: what was chosen, what was considered in
 | Latest year | Same months year to date | Wait for full-year data; use the last 12 months | The analysis asks what's happening now. Same months avoid seasonal bias in unadjusted data. The cost is a noisier final step, flagged in the article. |
 | Data | Unadjusted monthly LFS | Seasonally adjusted series | Detailed age-by-sex series aren't published seasonally adjusted. Annual averages remove seasonality anyway. |
 
+## Provincial follow-up
+
+| Decision | Chosen | Alternatives considered | Why |
+|---|---|---|---|
+| Shares of Canada's offset | One national decomposition with 120 province × age groups | Weight each province's own offset by its population share | The 120-group version adds up exactly to the national total, so "Quebec supplied 49%" is a clean statement. Weighting separate runs doesn't add up, because each province's rate has its own denominator. Cost: Canada's offset is 2.17 rather than 2.20 (moves between provinces count as mix). |
+| Older-worker comparison | Age-standardized 55–69 rate, Canada's 2011 weights | Plain 55–69 or 55+ rates | Plain rates fall as a province's older population shifts toward the late 60s. Early on, plain rates made all three Prairie provinces look like they were falling; standardized, Saskatchewan and Manitoba are flat and only Alberta falls. |
+| Source for older-worker rates | Published annual table 14-10-0327-01 | Rates computed from the monthly table | Anyone can look the published rates up. Small-province rates computed from rounded monthly cells can differ by up to 1.5 points (Prince Edward Island). |
+| Periods | 2011–19, 2020–23, since 2024, as averages per year | 2011–19 against since 2024 only | Dropping 2020–23 hid 39% of the offset and made Ontario look like it never contributed. Averages per year let periods of different lengths sit on one chart. |
+| Chart 3 groups | Quebec, Ontario, BC, Atlantic, Prairies | All ten provinces | The seven smaller provinces together supply about 5% of the offset; ten rows of near-zero bars would bury the story. Every province is in the tables. |
+| Suppressed values | Fill as total minus the other sex | Drop the province; start later | The fill is exact arithmetic (men + women = total), affects only the split by sex, and keeps every province in from 2011. Every fill is listed. |
+| Rounding check | Parts must match the actual change within 0.1 points | 0.02, as for Canada | Rounding to the nearest 100 people leaves gaps up to 0.08 in Prince Edward Island. A coding error would be much bigger. |
+| Room left | Two benchmarks: best provinces (0.5–0.9 pt) and remaining gaps (about 0.1 pt) | A single "ceiling" | The best rates come mostly from the Prairies and PEI and may not carry over, so they're a benchmark, not a ceiling. The remaining-gaps figure answers a narrower question: what if the provinces still below Canada caught up? |
+| Word for the participation effect | "Offset", defined once as arithmetic | "Participation effect"; "within-age-group rise" | Shorter in posts, and Chart 1 shows it offsetting aging in most provinces. Defined as arithmetic so it isn't read as aging causing it. |
+
 ## Title history
 
 The article's title changed three times while the analysis was being written up. Each change moved the title closer to the main finding: what is happening now that population growth has slowed.
