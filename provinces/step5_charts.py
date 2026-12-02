@@ -1,10 +1,11 @@
-"""Step 4: draw the four charts, for the write-up and for LinkedIn.
+"""Step 5: draw the four charts, for the write-up and for LinkedIn.
 
 Every number on a chart comes from the CSV files made in steps 1 to 3; nothing is typed in.
 The titles state findings, so they're kept together at the top of this file. After a data
 refresh, read them again: if a finding changes, change the title here.
 
-Inputs:  output/provinces/chart1_data.csv ... chart4_data.csv, run_info.json
+Inputs:  output/provinces/chart1_data.csv ... chart4_data.csv, run_info.json,
+         province_by_age_by_year.csv (for the "since 2024" footnote)
 Outputs: output/provinces/chart1_...png to chart4_...png (write-up, 10 x 8.6 in)
          output/provinces/linkedin/chart1_...png to chart4_...png (LinkedIn, 4:5)
 """
@@ -96,7 +97,8 @@ def chart2(info, fmt):
     y = np.arange(len(d))
     for i, (a, b) in enumerate(zip(first, last)):
         ax.plot([a, b], [i, i], color=LIGHT_GREY, lw=2, solid_capstyle="round", zorder=2)
-    ax.scatter(first, y, s=110, facecolor=BACKGROUND, edgecolor=MID_GREY, linewidth=2.4, zorder=6)
+    # hollow ring for the start year, drawn on top, so a 2025 dot underneath stays visible
+    ax.scatter(first, y, s=110, facecolor="none", edgecolor=MID_GREY, linewidth=2.4, zorder=6)
     ax.scatter(last, y, s=110, color=GOLD, edgecolor=BACKGROUND, linewidth=2, zorder=5)
     gap = 0.75 if fmt == "article" else 0.95   # distance from a dot to its label
     for i, r in enumerate(d.itertuples()):
@@ -133,7 +135,8 @@ def grouped_bars(page, table, labels):
         yy = y + h * (1 - j)
         ax.barh(yy, table[period], height=h, color=colour, edgecolor=BACKGROUND, linewidth=2, zorder=3)
         for yi, v in zip(yy, table[period]):
-            ax.text(v + (0.006 if v >= 0 else -0.006), yi, signed(v, 2), va="center",
+            label = "\u22480" if abs(v) < 0.005 else signed(v, 2)   # don't print 0.00 on a non-zero bar
+            ax.text(v + (0.006 if v >= 0 else -0.006), yi, label, va="center",
                     ha="left" if v >= 0 else "right", fontsize=f["value"] - 0.5,
                     color=GREY if colour == MID_GREY else BLACK)
     ax.set_yticks(y, labels, fontsize=f["axis"], color=BLACK)
@@ -148,12 +151,19 @@ def grouped_bars(page, table, labels):
 
 
 def period_note(info):
+    """Footnote for 'Since 2024': which yearly changes it averages, and how much came in 2024."""
     last = nice_period(info["last_step"]).split(" ")
     year = int(last[0])
     months = last[1].strip("()") if len(last) > 1 else ""
     ytd = f" and {months} {year} vs {months} {year - 1}" if months else f" and {year}"
     years = ", ".join(str(y) for y in range(2024, year))
-    return f"*{years}{ytd}."
+    note = f"*Average of the yearly changes in {years}{ytd}."
+    cells = pd.read_csv(OUT / "province_by_age_by_year.csv")
+    since = cells[cells.period == "Since 2024"]
+    first_year = since[since.step.astype(str) == "2024"].offset.sum() / since.offset.sum()
+    if first_year > 0.5:
+        note += f" About {100 * first_year:.0f}% of the drop came in 2024."
+    return note
 
 
 def legend_for_periods(page, totals, who):
@@ -171,7 +181,8 @@ def chart3(info, fmt):
                 f"{period_note(info)} Atlantic: NL, PE, NS, NB. Prairies: MB, SK, AB.\n"
                 "Source: Statistics Canada, Table 14-10-0017-01; author's calculations.",
                 legend_rows=1 if fmt == "article" else 3, left=0.24 if fmt == "article" else 0.27, right=0.94)
-    labels = [g if fmt == "article" else g.replace(" provinces", "") for g in groups.index]
+    labels = [g if fmt == "article" else {"Atlantic provinces": "Atlantic", "Prairie provinces": "Prairies"}.get(g, g)
+              for g in groups.index]
     grouped_bars(page, groups, labels)
     legend_for_periods(page, t.loc["Canada (ten provinces)"], "Canada")
     return page
@@ -195,7 +206,7 @@ def main():
     for fmt, folder in [("article", OUT), ("linkedin", OUT / "linkedin")]:
         for number, draw in [(1, chart1), (2, chart2), (3, chart3), (4, chart4)]:
             draw(info, fmt).save(folder / FILES[number])
-    print("Step 4: saved four charts in output/provinces/ and four LinkedIn versions in output/provinces/linkedin/")
+    print("Step 5: saved four charts in output/provinces/ and four LinkedIn versions in output/provinces/linkedin/")
 
 
 if __name__ == "__main__":

@@ -1,7 +1,8 @@
 """Download full Statistics Canada tables (Canada and all provinces).
 
-The repo ships small extracts in data/, so you only need this to run a province with
-run.py, or to refresh the provincial follow-up with new data.
+The repo ships small extracts in data/ (Canada, and the provinces from 2011), so you only need
+this to start a province before 2011, to use data newer than the extracts, or to refresh the
+provincial follow-up.
 
     python analysis/download_data.py              # Table 14-10-0017-01 (monthly), the main table
     python analysis/download_data.py 14100327     # Table 14-10-0327-01 (annual), used by provinces/

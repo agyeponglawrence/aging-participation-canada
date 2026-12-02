@@ -7,12 +7,13 @@ It runs the steps in order and stops at the first error:
 
     step 1  each province on its own               -> Chart 1
     step 2  older-worker rates and convergence     -> Chart 2, room left
+    step 2b why Chart 1's two bars line up (aging drag vs offset)
     step 3  Canada split by province and age        -> Charts 3 and 4
-    step 4  draw the charts (write-up and LinkedIn)
-    step 5  check everything adds up; list the key numbers
+    step 4  check everything adds up; list every number to quote
+    step 5  draw the charts (write-up and LinkedIn)
     step 6  put every table in one Excel workbook
 
-With --refresh it first downloads both tables (about 60 MB) and runs step 0 to cut them
+Run it from the repository folder. With --refresh it first downloads both tables (about 60 MB) and runs step 0 to cut them
 down. Everything lands in output/provinces/. Takes under a minute without --refresh.
 """
 import runpy
@@ -22,8 +23,8 @@ import time
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-STEPS = ["step1_each_province.py", "step2_older_workers.py", "step3_province_by_age.py",
-         "step4_charts.py", "step5_checks_and_key_numbers.py", "step6_workbook.py"]
+STEPS = ["step1_each_province.py", "step2_older_workers.py", "step2b_aging_vs_offset.py", "step3_province_by_age.py",
+         "step4_checks_and_key_numbers.py", "step5_charts.py", "step6_workbook.py"]
 
 
 def main():

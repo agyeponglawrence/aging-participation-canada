@@ -1,7 +1,8 @@
-"""Step 5: check that everything adds up, then list every number quoted in the posts and write-up.
+"""Step 4: check that everything adds up, then list every number quoted in the posts and write-up.
 
 Part 1, checks. The script stops with an error if any of these fail:
-  - Canada from the provincial data matches the national package exactly.
+  - Canada from the provincial data matches the national package exactly (when both files end
+    in the same month; after a refresh the national file is older, so this check is skipped).
   - Each place's aging + offset equals its actual change (within published rounding).
   - The province x age version adds up: provinces sum to the total, age groups sum to the total.
   - Canada's standardized 55-69 rate in the base year equals its plain 55-69 rate (it should,
@@ -16,7 +17,7 @@ Outputs: output/provinces/key_numbers.md and key_numbers.csv
 """
 import pandas as pd
 
-from common import ABBR, AGE_GROUPS, OUT, PROVINCES, ROOT, START, load_info
+from common import ABBR, AGE_GROUPS, OUT, PROVINCE_GROUPS, PROVINCES, ROOT, START, load_info
 from lfp import decompose, load
 
 info = load_info()
@@ -35,15 +36,27 @@ def read(name, **kw):
 
 # ============================== Part 1: checks ==============================================
 chart1 = read("chart1_data.csv").set_index("geo")
-national = decompose(load(ROOT / "data" / "raw" / "statcan_14-10-0017-01_canada.csv", "Canada"), "Canada", START)
-for col, nat in [("aging", national.annual.aging.sum()), ("offset", national.annual.participation.sum())]:
-    assert abs(chart1.loc["Canada", col] - nat) < 1e-6, f"Canada {col}: provincial data and national file differ"
+national_monthly = load(ROOT / "data" / "raw" / "statcan_14-10-0017-01_canada.csv", "Canada")
+if str(national_monthly.index.max()) == info["latest_month"]:
+    national = decompose(national_monthly, "Canada", START)
+    for col, nat in [("aging", national.annual.aging.sum()), ("offset", national.annual.participation.sum())]:
+        assert abs(chart1.loc["Canada", col] - nat) < 1e-6, f"Canada {col}: provincial data and national file differ"
+else:
+    print(f"  (Skipped the national comparison: the national file ends {national_monthly.index.max()}, "
+          f"the provincial data {info['latest_month']}.)")
 assert (chart1.aging + chart1.offset - chart1.actual_change).abs().max() < 0.1, "aging + offset != actual"
 
 cells = read("province_by_age_by_year.csv")
 c3, c4 = read("chart3_data.csv", index_col=0), read("chart4_data.csv", index_col=0)
+# every province and every age band belongs to exactly one chart group
+assert sorted(sum(PROVINCE_GROUPS.values(), [])) == sorted(PROVINCES), "Chart 3 groups don't cover the ten provinces"
+assert sorted(sum(AGE_GROUPS.values(), [])) == sorted(cells.age.unique()), "Chart 4 groups don't cover the age bands"
+# each chart's Canada row equals the per-year total worked out straight from the 120 groups
+n_steps = cells.drop_duplicates("step").groupby("period").size()
+direct = cells.groupby("period").offset.sum() / n_steps
 for t in (c3, c4):
     assert (t.drop(index="Canada (ten provinces)").sum() - t.loc["Canada (ten provinces)"]).abs().max() < 1e-5
+    assert (t.loc["Canada (ten provinces)"] - direct[t.columns]).abs().max() < 1e-5, "chart total != 120-group total"
 totals = read("province_by_age_totals.csv", index_col=[0, 1])
 span = f"{START} to latest"
 # (the CSVs are rounded to 6 decimals, hence the small tolerances; step 3 checks exactness in memory)
@@ -59,7 +72,7 @@ pick = annual[(annual.GEO == "Canada") & (annual.Gender == "Total - Gender") & (
 lf = pick[pick["Labour force characteristics"] == "Labour force"].VALUE.sum()
 pop = pick[pick["Labour force characteristics"] == "Population"].VALUE.sum()
 assert abs(ca_std_start - 100 * lf / pop) < 0.05, "standardized rate check failed"
-print("Step 5: all checks passed.")
+print("Step 4: all checks passed.")
 
 # ============================== Part 2: key numbers =========================================
 P = chart1.loc[PROVINCES]
@@ -193,6 +206,18 @@ for y in [2024, 2025]:
     add(S4, f"Canada: offset in {y}", ca.loc[y, "offset"], source="each_province_by_year.csv")
 add(S4, f"Canada: offset in {info['last_step']}", ca.offset.iloc[-1], source="each_province_by_year.csv")
 
+S6 = "Why Chart 1's bars line up (step 2b)"
+avo = read("aging_vs_offset.csv").set_index("geo")
+for r in read("aging_vs_offset_tests.csv").itertuples():
+    add(S6, f"Correlation: {r.test} (95% range {r.low_95:.2f} to {r.high_95:.2f})", r.correlation, 2, "",
+        "aging_vs_offset_tests.csv")
+rise = [c for c in avo.columns if c.startswith("rise_in_55plus")][0]
+for g in PROVINCES:
+    add(S6, f"{g}: aging drag with Canada's participation rates", avo.loc[g, "aging_with_canada_rates"],
+        source="aging_vs_offset.csv")
+    add(S6, f"{g}: rise in the 55+ share of the 15+ population ({rise[-9:].replace('_', ' to ')})",
+        avo.loc[g, rise], 1, "points", "aging_vs_offset.csv")
+
 S5 = "Room left and labour market context"
 for r in read("room_left.csv").itertuples():
     add(S5, r.calculation, r.points_added_to_canada_rate, source="room_left.csv")
@@ -211,9 +236,9 @@ def show(value, decimals):
     text = f"{value:.{decimals}f}"
     return text[1:] if text.startswith("-") and float(text) == 0 else text
 
-lines = ["# Key numbers", "",
+lines = ["# Numbers to quote", "",
          f"Every figure quoted in the provincial posts and write-up. Data: monthly to {info['latest_month']}, "
-         f"annual to {LATEST}. Made by `provinces/step5_checks_and_key_numbers.py`; don't edit by hand.", "",
+         f"annual to {LATEST}. Made by `provinces/step4_checks_and_key_numbers.py`; don't edit by hand.", "",
          "Points are percentage points of the participation rate. Shares are of the total named in the row.", ""]
 for section, t in key.groupby("section", sort=False):
     lines += [f"## {section}", "", "| Number | Value | Unit | File |", "|---|---:|---|---|"]

@@ -9,7 +9,7 @@
 
 The analysis uses only the **Population** and **Labour force** rows. Statistics Canada revises the Labour Force Survey from time to time (for example when it rebases to new population estimates), so a fresh download may give slightly different numbers.
 
-For provinces, run `python analysis/download_data.py` to fetch the full table. The full file is large, so it is git-ignored.
+For provinces, use the provincial extract described below, or run `python analysis/download_data.py` to fetch the full table (needed only to start before 2011 or for newer data). The full file is large, so it is git-ignored.
 
 ## Provincial follow-up
 

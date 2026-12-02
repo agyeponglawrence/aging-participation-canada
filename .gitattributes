@@ -1,0 +1,5 @@
+# keep line endings the same on every computer, so reruns don't show as changes
+*.csv text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf

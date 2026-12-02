@@ -51,7 +51,7 @@ I use 5-year age groups for men and women, compute the split year by year from 2
 
 ## Provincial follow-up
 
-The [`provinces/`](provinces/) folder extends the analysis to the provinces. Same data, same decomposition, three additions.
+The [`provinces/`](provinces/) folder extends the analysis to the provinces. Same monthly data and decomposition, plus Statistics Canada's annual table for older-worker rates. Four additions.
 
 **1. Each province on its own.** The decomposition above, run separately for each province (12 age groups, and 24 age-sex cells for the split by sex). Each province's aging part and offset add up to the change in its own participation rate. Here "offset" is the participation effect: the part of the change that came from participation within age groups.
 
@@ -63,7 +63,7 @@ $$
 
 where $S_{pa}$ is the group's share of the ten-province 15+ population. Each group's second term is its contribution to Canada's offset, in points of Canada's rate, so contributions add up across provinces, across ages, or both. Two differences from the national version:
 
-- Canada's offset comes to **2.17** points instead of 2.20, because people moving between provinces now count as a change in the population mix.
+- Canada's offset comes to **2.17** points instead of 2.20, because shifts in where people live (moves between provinces, where newcomers settle, births and deaths) now count as a change in the population mix.
 - The total is the sum of the 120 groups, so there's no rounding gap: the parts add up to the change exactly.
 
 **3. Age-standardized older-worker rates.** A province's participation rate at 55 to 69 falls when more of its 55-to-69-year-olds are in their late 60s. To compare behaviour, not age mix, each province's published rates for 55–59, 60–64 and 65–69 (Table 14-10-0327-01, annual) are averaged with Canada's 2011 population weights:
@@ -78,17 +78,21 @@ Convergence is the correlation, across the ten provinces, between the 2011 stand
 
 **Room left.** Two benchmarks, both applied to Canada's 2025 population:
 - *Best provinces:* the highest provincial rate in 2025 for each sex and band from 55 to 69 (second-highest for the low end), with all other ages at their actual rates.
-- *Remaining gaps:* Newfoundland and Labrador, New Brunswick and Nova Scotia at 55 to 69, and Quebec at 65 to 69, raised to Canada's 2025 rate wherever they're below it.
+- *Remaining gaps:* the four provinces that started below Canada in 2011, where they're still below it: Newfoundland and Labrador, New Brunswick and Nova Scotia at 55 to 69, and Quebec at 65 to 69, raised to Canada's 2025 rate. (Manitoba is now slightly below Canada too; adding it changes the result by about 0.01 point.)
+
+**4. Why Chart 1's bars line up** (`step2b_aging_vs_offset.py`). Provinces with a bigger aging drag tended to have a bigger offset (correlation 0.78). Two tests:
+- Each province's aging drag recomputed with Canada's participation rates barely changes (correlation 1.00 with the actual drag). So the drag reflects how fast each province's population aged, not how few of its older people work.
+- Accounting for each province's 2011 older-worker rate, the correlation between the two bars falls to about 0 (95% range −0.68 to 0.65). The provinces that aged fastest (Atlantic Canada and Quebec) also happen to be the ones whose older workers started furthest behind, so they had the most room to catch up.
 
 **Small provinces.** A few monthly values are suppressed (the labour force of women 70 and over: 17 months in Newfoundland and Labrador and 4 in Prince Edward Island since 2011). Each is filled as the total minus men. Because published figures are rounded to the nearest 100 people, the two parts can miss a small province's actual change by a few hundredths of a point in a year (at most 0.08, in Prince Edward Island).
 
-**Checks** (`provinces/step5_checks_and_key_numbers.py`, which stops if any fails):
+**Checks** (`provinces/step4_checks_and_key_numbers.py`, which stops if any fails):
 - Canada from the provincial extract matches the national file exactly.
 - Each province's two parts add up to its actual change, within rounding.
 - The 120-group contributions add up across provinces and across ages to the same total.
 - Canada's standardized 55–69 rate in 2011 equals its plain 55–69 rate, as it must, because the weights are Canada's own 2011 population.
 
-**Robustness of convergence.** The correlation stays between −0.84 and −0.95 for each five-year band separately, for men and for women, with three-year averages at each end, and when the starting level (2012) and the change (2013 onward) don't share a year.
+**Checks on convergence.** The correlation stays between −0.84 and −0.95 for each five-year band separately, for men and for women, with three-year averages at each end, and when the starting level (2012) and the change (2013 onward) don't share a year.
 
 **Caveats specific to the provinces.** Survey samples are small in the Atlantic provinces, so single years are noisy. The offset also picks up changes in who is in each age group: the 2022–24 population surge changed that mix, especially among young adults.
 

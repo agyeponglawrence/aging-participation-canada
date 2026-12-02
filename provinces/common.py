@@ -49,6 +49,9 @@ AGE_GROUPS = {
 
 # ---- Time --------------------------------------------------------------------------------
 START = 2011   # base year: the year the first baby boomers turned 65 (see DECISIONS.md)
+if START != 2011:
+    raise SystemExit("The periods below, the chart legends and some numbers in step 4 are built around a "
+                     "2011 start. To use another start year, edit PERIODS here and those labels first.")
 
 # Each yearly step is named by its later year: step "2020" is the change from 2019 to 2020.
 # So "2011-19" covers the 8 steps 2012..2019 (the change from 2011 to 2019), "2020-23" the 4

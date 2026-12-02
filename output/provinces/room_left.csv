@@ -1,4 +1,4 @@
 calculation,points_added_to_canada_rate,detail
 "Best province rate in each sex and age group, applied to Canada",0.930056,Men 55-59: SK; Men 60-64: AB; Men 65-69: PE; Women 55-59: QC; Women 60-64: SK; Women 65-69: MB
 "Second-best province rate in each sex and age group, applied to Canada",0.520278,Men 55-59: BC; Men 60-64: SK; Men 65-69: BC; Women 55-59: PE; Women 60-64: PE; Women 65-69: ON
-Remaining gaps: provinces below the national rate raised to Canada's rate,0.114043,"NL 55-59, 60-64, 65-69; NB 55-59, 60-64, 65-69; NS 55-59, 60-64, 65-69; QC 65-69"
+"Remaining gaps: NL, NB and NS (55-69) and Quebec (65-69) raised to Canada's rate",0.114043,"NL 55-59, 60-64, 65-69; NB 55-59, 60-64, 65-69; NS 55-59, 60-64, 65-69; QC 65-69"

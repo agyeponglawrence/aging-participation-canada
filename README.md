@@ -9,13 +9,13 @@ The analysis splits the change in Canada's labour force participation rate since
 
 **Main result:** aging took 4.1 percentage points off the participation rate between 2011 and 2026. Rising participation, mostly among older women, gave back 2.2 points. Since 2024 that offset has stopped.
 
-> **New: the provincial follow-up.** Where did that 2.2-point offset come from, and what changed when it stopped? The [`provinces/`](provinces/) folder runs the analysis for every province and reproduces all four charts in the series with one command: `python provinces/run_all.py`. Start with [provinces/README.md](provinces/README.md).
+> **New: the provincial follow-up.** It asks where that 2.2-point offset came from and what changed when it stopped. The [`provinces/`](provinces/) folder runs the analysis for every province and reproduces all four charts in the series with one command: `python provinces/run_all.py`. Start with [provinces/README.md](provinces/README.md).
 
 ---
 
 ## Start here
 
-Pick the route that suits you. You don't need all three.
+Pick the route that suits you. You don't need all of them.
 
 | I want to… | Go to |
 |---|---|
@@ -83,7 +83,7 @@ If the download fails (Statistics Canada's site is sometimes down for maintenanc
 | `excel/` | `Aging_LFP_shift_share_Canada.xlsx`: the full analysis with live formulas, so every number traces back to a Statistics Canada row. `original_working_file.xlsx`: the working file I first built the analysis in (pivot tables, age groups only). |
 | `analysis/` | The Python scripts. `run.py` is the only one most people need. |
 | `shiftshare/` | The decomposition itself, written so it works on any data (see below) |
-| `provinces/` | The provincial follow-up: six short steps and one command that runs them all |
+| `provinces/` | The provincial follow-up: short numbered steps and one command that runs them all |
 | `data/raw/` | The Statistics Canada data for Canada |
 | `data/provinces/` | Small extracts of the two Statistics Canada tables the provincial follow-up uses |
 | `output/canada/` | Results for Canada: tables and charts |

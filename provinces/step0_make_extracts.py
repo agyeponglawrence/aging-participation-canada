@@ -44,13 +44,13 @@ def main():
     DATA.mkdir(parents=True, exist_ok=True)
 
     monthly = cut(RAW_MONTHLY, ["Population", "Labour force"], [ALL, *BANDS], f"{START}-01")
-    monthly.to_csv(MONTHLY, index=False, compression="gzip")
+    monthly.to_csv(MONTHLY, index=False, compression={"method": "gzip", "mtime": 0})  # mtime 0: same data, same file
     print(f"Saved {MONTHLY.name}: {len(monthly):,} rows, {monthly['REF_DATE'].min()} to {monthly['REF_DATE'].max()}")
 
     annual_ages = [ALL, "15 to 24 years", "25 to 54 years", "55 to 59 years", "60 to 64 years", "65 to 69 years"]
     annual = cut(RAW_ANNUAL, ["Population", "Labour force", "Participation rate", "Unemployment rate"],
                  annual_ages, str(START))
-    annual.to_csv(ANNUAL, index=False, compression="gzip")
+    annual.to_csv(ANNUAL, index=False, compression={"method": "gzip", "mtime": 0})
     print(f"Saved {ANNUAL.name}: {len(annual):,} rows, {annual['REF_DATE'].min()} to {annual['REF_DATE'].max()}")
 
 

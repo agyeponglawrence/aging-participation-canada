@@ -174,9 +174,35 @@ Charts 3 and 4: Canada's offset split by province and age group,Ontario: share o
 "Own-province offsets (each province's own rate, from step 1)",Canada: offset in 2024,-0.350000,points,each_province_by_year.csv
 "Own-province offsets (each province's own rate, from step 1)",Canada: offset in 2025,-0.030000,points,each_province_by_year.csv
 "Own-province offsets (each province's own rate, from step 1)",Canada: offset in 2026 YTD (Jan-Oct),-0.010000,points,each_province_by_year.csv
+Why Chart 1's bars line up (step 2b),Correlation: Aging drag vs offset (the pattern on Chart 1) (95% range 0.30 to 0.95),0.780000,,aging_vs_offset_tests.csv
+Why Chart 1's bars line up (step 2b),"Correlation: Aging drag vs offset, after accounting for the 2011 older-worker (55-69) rate (95% range -0.68 to 0.65)",-0.030000,,aging_vs_offset_tests.csv
+Why Chart 1's bars line up (step 2b),"Correlation: Aging drag vs offset, after accounting for the 2011 overall participation rate (95% range -0.37 to 0.84)",0.390000,,aging_vs_offset_tests.csv
+Why Chart 1's bars line up (step 2b),"Correlation: Offset vs 2011 older-worker rate, after accounting for the aging drag (95% range -0.97 to -0.44)",-0.850000,,aging_vs_offset_tests.csv
+Why Chart 1's bars line up (step 2b),Correlation: Aging drag with own rates vs with Canada's rates (95% range 0.98 to 1.00),1.000000,,aging_vs_offset_tests.csv
+Why Chart 1's bars line up (step 2b),Correlation: Rise in the 55+ population share vs 2011 older-worker rate (95% range -0.94 to -0.23),-0.750000,,aging_vs_offset_tests.csv
+Why Chart 1's bars line up (step 2b),Newfoundland and Labrador: aging drag with Canada's participation rates,-8.040000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Newfoundland and Labrador: rise in the 55+ share of the 15+ population (2011 to 2025),10.000000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Prince Edward Island: aging drag with Canada's participation rates,-3.690000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Prince Edward Island: rise in the 55+ share of the 15+ population (2011 to 2025),3.200000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Nova Scotia: aging drag with Canada's participation rates,-4.950000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Nova Scotia: rise in the 55+ share of the 15+ population (2011 to 2025),5.800000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),New Brunswick: aging drag with Canada's participation rates,-6.040000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),New Brunswick: rise in the 55+ share of the 15+ population (2011 to 2025),7.000000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Quebec: aging drag with Canada's participation rates,-5.280000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Quebec: rise in the 55+ share of the 15+ population (2011 to 2025),5.900000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Ontario: aging drag with Canada's participation rates,-3.660000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Ontario: rise in the 55+ share of the 15+ population (2011 to 2025),4.600000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Manitoba: aging drag with Canada's participation rates,-2.310000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Manitoba: rise in the 55+ share of the 15+ population (2011 to 2025),2.100000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Saskatchewan: aging drag with Canada's participation rates,-2.810000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Saskatchewan: rise in the 55+ share of the 15+ population (2011 to 2025),2.700000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Alberta: aging drag with Canada's participation rates,-4.270000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),Alberta: rise in the 55+ share of the 15+ population (2011 to 2025),5.400000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),British Columbia: aging drag with Canada's participation rates,-3.730000,points,aging_vs_offset.csv
+Why Chart 1's bars line up (step 2b),British Columbia: rise in the 55+ share of the 15+ population (2011 to 2025),3.600000,points,aging_vs_offset.csv
 Room left and labour market context,"Best province rate in each sex and age group, applied to Canada",0.930000,points,room_left.csv
 Room left and labour market context,"Second-best province rate in each sex and age group, applied to Canada",0.520000,points,room_left.csv
-Room left and labour market context,Remaining gaps: provinces below the national rate raised to Canada's rate,0.110000,points,room_left.csv
+Room left and labour market context,"Remaining gaps: NL, NB and NS (55-69) and Quebec (65-69) raised to Canada's rate",0.110000,points,room_left.csv
 Room left and labour market context,"Canada: unemployment rate, 2019",5.700000,%,labour_market_context.csv
 Room left and labour market context,"Canada: participation rate ages 15-24, 2019",65.800000,%,labour_market_context.csv
 Room left and labour market context,"Canada: unemployment rate, 2020",9.700000,%,labour_market_context.csv

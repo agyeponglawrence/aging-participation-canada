@@ -34,9 +34,10 @@ from common import ABBR, ANNUAL, OUT, PROVINCES, START, save_info
 BANDS = ["55 to 59 years", "60 to 64 years", "65 to 69 years"]
 SEX = {"Total - Gender": "Total", "Men+": "Men", "Women+": "Women"}
 
-# Provinces still below the national older-worker rate, and the bands where the gap is.
-# Used for the "remaining gaps" calculation. Quebec is level with Canada at 55-64, so only
-# its 65-69 gap counts.
+# The provinces that started below Canada's older-worker rate in 2011, and the bands where
+# they're still below it. Used for the "remaining gaps" calculation. Quebec is level with
+# Canada at 55-64 by 2025, so only its 65-69 gap counts. (Manitoba is also slightly below
+# Canada in 2025, 57.8% vs 58.7%; adding it would add about 0.01 point.)
 REMAINING_GAPS = {
     "Newfoundland and Labrador": BANDS,
     "New Brunswick": BANDS,
@@ -136,7 +137,11 @@ def main():
                 shortfall = rate.loc[("Canada", sex, band, latest)] - rate.loc[(geo, sex, band, latest)]
                 gain += pop.loc[(geo, sex, band, latest)] * max(shortfall, 0) / 100
         used.append(f"{ABBR[geo]} {', '.join(short(b) for b in bands)}")
-    room.append({"calculation": "Remaining gaps: provinces below the national rate raised to Canada's rate",
+    below = [g for g in PROVINCES if std.loc[g, latest] < std.loc["Canada", latest] and g not in REMAINING_GAPS]
+    if below:   # flag, so the list above gets a second look after a data refresh
+        print(f"  Note: also below Canada's standardized 55-69 rate in {latest} but not in REMAINING_GAPS: "
+              + ", ".join(f"{g} ({std.loc[g, latest]:.1f})" for g in below))
+    room.append({"calculation": "Remaining gaps: NL, NB and NS (55-69) and Quebec (65-69) raised to Canada's rate",
                  "points_added_to_canada_rate": 100 * gain / pop15, "detail": "; ".join(used)})
     pd.DataFrame(room).to_csv(OUT / "room_left.csv", index=False, float_format="%.6f")
 

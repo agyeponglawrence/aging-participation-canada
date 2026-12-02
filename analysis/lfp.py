@@ -38,7 +38,9 @@ def load(path, geo: str = "Canada") -> pd.DataFrame:
     geos = sorted(d['GEO'].dropna().unique())
     if geo not in geos:
         raise SystemExit(f"GEO '{geo}' not in {path}. Available: {', '.join(geos)}\n"
-                         "The bundled file covers Canada only; run analysis/download_data.py for provinces.")
+                         "The national file covers Canada only. For a province, use the provincial extract "
+                         "(--data data/provinces/lfs_14-10-0017-01_provinces.csv.gz) or the full table "
+                         "(python analysis/download_data.py). Check the spelling, e.g. \"British Columbia\".")
     d = d[(d['GEO'] == geo) & d['Labour force characteristics'].isin(['Population', 'Labour force'])
           & d['Gender'].isin([TOTAL, *SEXES]) & d['Age group'].isin([ALL, *BANDS])]
     p = d.pivot_table(index='REF_DATE', columns=['Labour force characteristics', 'Gender', 'Age group'],
@@ -93,6 +95,10 @@ def fill_suppressed(monthly: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
                 missing = monthly[col].isna() & total.notna() & monthly[oth].notna()
                 if missing.any():
                     monthly.loc[missing, col] = total[missing] - monthly.loc[missing, oth]
+                    # independent rounding could in theory give a negative or zero value; stop if so
+                    if (monthly.loc[missing, col] <= 0).any():
+                        raise SystemExit(f"Filling {measure} {SEXES[sex]} {SHORT[band]} gave a value of zero or "
+                                         "less; use a wider age group or a later start year.")
                     months = monthly.index[missing]
                     report.append({'measure': measure, 'sex': SEXES[sex], 'age': SHORT[band],
                                    'months_filled': int(missing.sum()),
@@ -114,6 +120,9 @@ def steps(monthly: pd.DataFrame, start: int = 2011) -> tuple[list, str]:
     last_year = int(years.max())
     last_month = int(monthly.index[years == last_year].month.max())
     full_last = last_year if last_month == 12 else last_year - 1
+    if start < int(years.min()):
+        raise SystemExit(f"start year {start} is before the data begin ({years.min()}); "
+                         "use a later --start or the full table from analysis/download_data.py")
     if start >= full_last:
         raise SystemExit(f"start year must be before {full_last}")
     in_span = (years >= start) & (years <= full_last)
@@ -125,7 +134,7 @@ def steps(monthly: pd.DataFrame, start: int = 2011) -> tuple[list, str]:
         mon = monthly.index.month
         ytd = monthly[(mon <= last_month) & (years >= last_year - 1)]
         ytd = ytd.groupby(ytd.index.year).mean()
-        months = f"Jan-{pd.Timestamp(2000, last_month, 1):%b}"
+        months = "Jan" if last_month == 1 else f"Jan-{pd.Timestamp(2000, last_month, 1):%b}"
         last_label = f"{last_year} YTD ({months})"
         pairs.append((last_label, ytd.loc[last_year - 1], ytd.loc[last_year]))
     return pairs, last_label
@@ -157,9 +166,11 @@ def decompose(monthly: pd.DataFrame, geo: str = "", start: int = 2011) -> Result
         # published figure to the nearest 100 people, independently, so the groups don't add up
         # exactly to the published total. That leaves a small gap: under 0.02 points for Canada
         # and the large provinces, up to about 0.08 in Prince Edward Island. A coding error would
-        # be far bigger than 0.1, so that's the limit.
+        # be far bigger. The limit is 0.02 for places with over a million people aged 15+ (as
+        # before) and 0.1 for the small provinces.
         gap = max(abs(age['total'].sum() - actual), abs(sex['total'].sum() - actual))
-        assert gap < 0.1, f"{geo} {label}: effects miss the actual change by {gap:.3f} points"
+        limit = 0.02 if t0 > 1000 else 0.1   # populations are in thousands
+        assert gap < limit, f"{geo} {label}: effects miss the actual change by {gap:.3f} points"
         worst_gap = max(worst_gap, gap)
         annual.append({'step': label, 'aging': age['aging'].sum(),
                        'participation': age['participation'].sum(), 'actual_change': actual})

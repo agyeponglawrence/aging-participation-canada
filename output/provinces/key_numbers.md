@@ -1,6 +1,6 @@
-# Key numbers
+# Numbers to quote
 
-Every figure quoted in the provincial posts and write-up. Data: monthly to 2026-10, annual to 2025. Made by `provinces/step5_checks_and_key_numbers.py`; don't edit by hand.
+Every figure quoted in the provincial posts and write-up. Data: monthly to 2026-10, annual to 2025. Made by `provinces/step4_checks_and_key_numbers.py`; don't edit by hand.
 
 Points are percentage points of the participation rate. Shares are of the total named in the row.
 
@@ -199,13 +199,44 @@ Points are percentage points of the participation rate. Shares are of the total 
 | Canada: offset in 2025 | -0.03 | points | `each_province_by_year.csv` |
 | Canada: offset in 2026 YTD (Jan-Oct) | -0.01 | points | `each_province_by_year.csv` |
 
+## Why Chart 1's bars line up (step 2b)
+
+| Number | Value | Unit | File |
+|---|---:|---|---|
+| Correlation: Aging drag vs offset (the pattern on Chart 1) (95% range 0.30 to 0.95) | 0.78 |  | `aging_vs_offset_tests.csv` |
+| Correlation: Aging drag vs offset, after accounting for the 2011 older-worker (55-69) rate (95% range -0.68 to 0.65) | -0.03 |  | `aging_vs_offset_tests.csv` |
+| Correlation: Aging drag vs offset, after accounting for the 2011 overall participation rate (95% range -0.37 to 0.84) | 0.39 |  | `aging_vs_offset_tests.csv` |
+| Correlation: Offset vs 2011 older-worker rate, after accounting for the aging drag (95% range -0.97 to -0.44) | -0.85 |  | `aging_vs_offset_tests.csv` |
+| Correlation: Aging drag with own rates vs with Canada's rates (95% range 0.98 to 1.00) | 1.00 |  | `aging_vs_offset_tests.csv` |
+| Correlation: Rise in the 55+ population share vs 2011 older-worker rate (95% range -0.94 to -0.23) | -0.75 |  | `aging_vs_offset_tests.csv` |
+| Newfoundland and Labrador: aging drag with Canada's participation rates | -8.04 | points | `aging_vs_offset.csv` |
+| Newfoundland and Labrador: rise in the 55+ share of the 15+ population (2011 to 2025) | 10.0 | points | `aging_vs_offset.csv` |
+| Prince Edward Island: aging drag with Canada's participation rates | -3.69 | points | `aging_vs_offset.csv` |
+| Prince Edward Island: rise in the 55+ share of the 15+ population (2011 to 2025) | 3.2 | points | `aging_vs_offset.csv` |
+| Nova Scotia: aging drag with Canada's participation rates | -4.95 | points | `aging_vs_offset.csv` |
+| Nova Scotia: rise in the 55+ share of the 15+ population (2011 to 2025) | 5.8 | points | `aging_vs_offset.csv` |
+| New Brunswick: aging drag with Canada's participation rates | -6.04 | points | `aging_vs_offset.csv` |
+| New Brunswick: rise in the 55+ share of the 15+ population (2011 to 2025) | 7.0 | points | `aging_vs_offset.csv` |
+| Quebec: aging drag with Canada's participation rates | -5.28 | points | `aging_vs_offset.csv` |
+| Quebec: rise in the 55+ share of the 15+ population (2011 to 2025) | 5.9 | points | `aging_vs_offset.csv` |
+| Ontario: aging drag with Canada's participation rates | -3.66 | points | `aging_vs_offset.csv` |
+| Ontario: rise in the 55+ share of the 15+ population (2011 to 2025) | 4.6 | points | `aging_vs_offset.csv` |
+| Manitoba: aging drag with Canada's participation rates | -2.31 | points | `aging_vs_offset.csv` |
+| Manitoba: rise in the 55+ share of the 15+ population (2011 to 2025) | 2.1 | points | `aging_vs_offset.csv` |
+| Saskatchewan: aging drag with Canada's participation rates | -2.81 | points | `aging_vs_offset.csv` |
+| Saskatchewan: rise in the 55+ share of the 15+ population (2011 to 2025) | 2.7 | points | `aging_vs_offset.csv` |
+| Alberta: aging drag with Canada's participation rates | -4.27 | points | `aging_vs_offset.csv` |
+| Alberta: rise in the 55+ share of the 15+ population (2011 to 2025) | 5.4 | points | `aging_vs_offset.csv` |
+| British Columbia: aging drag with Canada's participation rates | -3.73 | points | `aging_vs_offset.csv` |
+| British Columbia: rise in the 55+ share of the 15+ population (2011 to 2025) | 3.6 | points | `aging_vs_offset.csv` |
+
 ## Room left and labour market context
 
 | Number | Value | Unit | File |
 |---|---:|---|---|
 | Best province rate in each sex and age group, applied to Canada | 0.93 | points | `room_left.csv` |
 | Second-best province rate in each sex and age group, applied to Canada | 0.52 | points | `room_left.csv` |
-| Remaining gaps: provinces below the national rate raised to Canada's rate | 0.11 | points | `room_left.csv` |
+| Remaining gaps: NL, NB and NS (55-69) and Quebec (65-69) raised to Canada's rate | 0.11 | points | `room_left.csv` |
 | Canada: unemployment rate, 2019 | 5.7 | % | `labour_market_context.csv` |
 | Canada: participation rate ages 15-24, 2019 | 65.8 | % | `labour_market_context.csv` |
 | Canada: unemployment rate, 2020 | 9.7 | % | `labour_market_context.csv` |

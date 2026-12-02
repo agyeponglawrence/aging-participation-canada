@@ -11,9 +11,10 @@ That lets you ask "how much of Canada's offset came from Quebec?" or "from peopl
 
 Why the national total differs a little from step 1 (2.17 vs 2.20)
 ---------------------------------------------------------------------
-With provinces as groups, population moving between provinces (say from Quebec to Alberta)
-counts as a change in the population mix, so it lands in the aging part rather than the
-offset. The national-only version can't see those moves. The difference is small.
+With provinces as groups, a shift in where people live (moves between provinces, where
+newcomers settle, and differences in births and deaths) counts as a change in the population
+mix, not in participation. The national-only version can't see those shifts. The difference
+is small.
 
 Inputs:  data/provinces/lfs_14-10-0017-01_provinces.csv.gz (ten provinces, total of both sexes)
 Outputs (in output/provinces/):
