@@ -4,6 +4,8 @@ Output: output/provinces/provincial_results.xlsx, one sheet per table, plus a "R
 sheet that says what each sheet is and which step made it. The values are the same as in
 the CSV files (Python did the arithmetic; the workbook is for looking, filtering and charting).
 """
+import re
+import zipfile
 from datetime import datetime
 
 import pandas as pd
@@ -48,12 +50,23 @@ def main():
                 pd.read_csv(OUT / file).to_excel(xl, sheet_name=sheet, index=False)
             except pd.errors.EmptyDataError:   # e.g. no values needed filling
                 pd.DataFrame({"note": ["nothing to show"]}).to_excel(xl, sheet_name=sheet, index=False)
-        # a fixed date, so rerunning on the same data gives the same file
-        xl.book.properties.created = xl.book.properties.modified = datetime(2026, 1, 1)
+        xl.book.properties.created = datetime(2026, 1, 1)   # fixed, see the note at the end
         for ws in xl.book.worksheets:          # readable column widths
             for col in ws.columns:
                 width = max(len(str(c.value)) if c.value is not None else 0 for c in col)
                 ws.column_dimensions[col[0].column_letter].width = min(max(10, width + 2), 70)
+    # An .xlsx is a zip file that stamps each part with the time it was written. Re-stamp them
+    # with a fixed time, so rerunning on the same data gives a byte-identical file in git.
+    parts = []
+    with zipfile.ZipFile(path) as z:
+        for info in z.infolist():
+            data = z.read(info.filename)
+            if info.filename == "docProps/core.xml":   # openpyxl writes the save time here
+                data = re.sub(rb"(<dcterms:modified[^>]*>)[^<]*", rb"\g<1>2026-01-01T00:00:00Z", data)
+            parts.append((info.filename, data))
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+        for name, data in parts:
+            z.writestr(zipfile.ZipInfo(name, date_time=(2026, 1, 1, 0, 0, 0)), data, zipfile.ZIP_DEFLATED)
     print(f"Step 6: saved {path.name} ({len(SHEETS)} sheets plus a read-me)")
 
 
