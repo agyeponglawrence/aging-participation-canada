@@ -22,8 +22,8 @@ from style import (BACKGROUND, BLACK, GOLD, GREY, LIGHT_GREY, MID_GREY, RULE, SH
 TITLES = {
     1: "Chart 1: Aging pulled every province down, some more than others.",
     2: "Chart 2: Older-worker participation converged. Provinces that started lower tended to rise more.",
-    3: "Chart 3: The offset held up until 2023, then turned negative, most of all in Ontario.",
-    4: "Chart 4: Since 2024, the offset has turned negative among people under 55. "
+    3: "Chart 3: The participation effect held up until 2023, then turned negative, most of all in Ontario.",
+    4: "Chart 4: Since 2024, the participation effect has turned negative among people under 55. "
        "Older workers are still adding, more slowly.",
 }
 FILES = {1: "chart1_aging_and_offset_by_province.png", 2: "chart2_older_worker_convergence.png",
@@ -53,7 +53,8 @@ def chart1(info, fmt):
                 f"Contribution to the change in the participation rate, {START} to "
                 f"{nice_period(info['last_step'])}, percentage points",
                 "Source: Statistics Canada, Table 14-10-0017-01; chained shift-share decomposition, "
-                "author's calculations.", left=0.27 if fmt == "article" else 0.255)
+                "author's calculations.", legend_rows=1 if fmt == "article" else 2,
+                left=0.27 if fmt == "article" else 0.255)
     ax, f = page.ax, page.f
     y, h = np.arange(len(d)), 0.38
     ax.barh(y + h / 2, d.offset, height=h, color=GOLD, edgecolor=BACKGROUND, linewidth=2, zorder=3)
@@ -77,9 +78,10 @@ def chart1(info, fmt):
     ticks = np.arange(lo + 0.6, hi + 0.1, 3)
     ax.set_xticks(ticks, [signed(t, 0) for t in ticks])
     ax.set_ylim(-0.7, len(d) - 0.3)
-    page.legend([Patch(color=MID_GREY, label="Aging"),
-                 Patch(color=GOLD, label="Offset (change within age groups)"),
-                 Line2D([], [], marker="D", ls="", color=BLACK, markersize=8, label="Actual change")], ncol=3)
+    page.legend([Patch(color=MID_GREY, label="Aging effect"),
+                 Patch(color=GOLD, label="Participation effect (change within age groups)"),
+                 Line2D([], [], marker="D", ls="", color=BLACK, markersize=8, label="Actual change")],
+                ncol=3 if fmt == "article" else 2)
     return page
 
 
@@ -176,7 +178,7 @@ def chart3(info, fmt):
     t = pd.read_csv(OUT / "chart3_data.csv", index_col=0)
     groups = t.drop(index="Canada (ten provinces)")
     page = Page(fmt, TITLES[3],
-                "Average yearly contribution to Canada's offset (change in participation within age groups), points",
+                "Average yearly contribution to Canada's participation effect (change within age groups), points",
                 f"{period_note(info)} Atlantic: NL, PE, NS, NB. Prairies: MB, SK, AB.\n"
                 "Source: Statistics Canada, Table 14-10-0017-01; author's calculations.",
                 legend_rows=1 if fmt == "article" else 3, left=0.24 if fmt == "article" else 0.27, right=0.94)
@@ -190,7 +192,7 @@ def chart3(info, fmt):
 def chart4(info, fmt):
     t = pd.read_csv(OUT / "chart4_data.csv", index_col=0)
     groups = t.drop(index="Canada (ten provinces)")
-    page = Page(fmt, TITLES[4], "Average yearly contribution to Canada's offset by age group, points",
+    page = Page(fmt, TITLES[4], "Average yearly contribution to Canada's participation effect by age group, points",
                 f"{period_note(info)} Ten provinces, province × age decomposition.\n"
                 "Source: Statistics Canada, Table 14-10-0017-01; author's calculations.",
                 legend_rows=1 if fmt == "article" else 3, left=0.20 if fmt == "article" else 0.24, right=0.94)
