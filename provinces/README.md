@@ -93,7 +93,7 @@ That downloads both tables (about 60 MB), cuts them down (step 0) and reruns eve
 Then:
 
 1. Open `output/provinces/key_numbers.md` and compare it with anything already published. (Step 4 skips its comparison with the national file, since that file stays at the national article's data.)
-2. Re-read the chart titles at the top of `step5_charts.py`. Chart 1's title fills itself in from the data; the others state findings in words, so check they still hold.
+2. Re-read the chart titles at the top of `step5_charts.py`. They state findings in words, so check they still hold.
 3. Check the few figures typed into the docs (METHOD.md, DECISIONS.md, data/README.md and this file: 2.17 vs 2.20, the suppressed months, the correlation range, 87%, the shares). They describe the October 2026 data.
 4. If step 2 prints a note that another province has fallen below Canada's older-worker rate, decide whether to add it to `REMAINING_GAPS`.
 

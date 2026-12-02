@@ -1,7 +1,7 @@
 """Step 5: draw the four charts, for the write-up and for LinkedIn.
 
 Every number on a chart comes from the CSV files made in steps 1 to 3; nothing is typed in.
-The titles state findings, so they're kept together at the top of this file. After a data
+The titles state findings, so they are kept together at the top of this file. After a data
 refresh, read them again: if a finding changes, change the title here.
 
 Inputs:  output/provinces/chart1_data.csv ... chart4_data.csv, run_info.json,
@@ -18,10 +18,9 @@ from common import OUT, START, load_info
 from style import (BACKGROUND, BLACK, GOLD, GREY, LIGHT_GREY, MID_GREY, RULE, SHORT_NAMES, Page, dash,
                    nice_period, signed)
 
-# ---- Titles (Chart 1's is filled in from the data) ----------------------------------------
+# ---- Titles ------------------------------------------------------------------------------
 TITLES = {
-    1: "Chart 1: Aging pulled every province down. The offset ranged from {top} points in {top_name} "
-       "to {bottom} in {bottom_name}.",
+    1: "Chart 1: Aging pulled every province down, some more than others.",
     2: "Chart 2: Older-worker participation converged. Provinces that started lower tended to rise more.",
     3: "Chart 3: The offset held up until 2023, then turned negative, most of all in Ontario.",
     4: "Chart 4: Since 2024, the offset has turned negative among people under 55. "

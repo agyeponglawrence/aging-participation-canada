@@ -32,7 +32,7 @@ plt.rcParams.update({"font.family": FONT, "axes.edgecolor": RULE, "axes.linewidt
 # ---- Sizes for each format ----------------------------------------------------------------
 FORMATS = {
     "article": dict(size=(10, 8.6), dpi=200, title=18, subtitle=13, axis=13, value=11.5,
-                    legend=12, note=10.5, title_chars=62, subtitle_chars=95, note_chars=125),
+                    legend=12, note=10.5, title_chars=68, subtitle_chars=95, note_chars=125),
     "linkedin": dict(size=(8, 10), dpi=270, title=21, subtitle=13, axis=15, value=16,
                      legend=14, note=11.5, title_chars=40, subtitle_chars=70, note_chars=88),
 }
