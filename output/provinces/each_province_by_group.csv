@@ -1,0 +1,265 @@
+geo,sex,age,aging,offset
+Canada,Men,15-19,-0.298108,-0.193720
+Canada,Men,20-24,-0.101993,-0.116461
+Canada,Men,25-29,0.126712,0.023383
+Canada,Men,30-34,0.509424,-0.006402
+Canada,Men,35-39,0.475567,0.012577
+Canada,Men,40-44,-0.092668,0.028107
+Canada,Men,45-49,-1.000780,0.032401
+Canada,Men,50-54,-1.166191,0.031284
+Canada,Men,55-59,-0.649365,0.229244
+Canada,Men,60-64,0.061170,0.273854
+Canada,Men,65-69,0.277335,0.133523
+Canada,Men,70+,0.257942,0.082727
+Canada,Women,15-19,-0.320587,-0.250902
+Canada,Women,20-24,-0.317260,0.044123
+Canada,Women,25-29,-0.119151,0.172314
+Canada,Women,30-34,0.224544,0.183031
+Canada,Women,35-39,0.304889,0.089234
+Canada,Women,40-44,-0.191642,0.102973
+Canada,Women,45-49,-0.855947,0.028867
+Canada,Women,50-54,-1.038790,0.187243
+Canada,Women,55-59,-0.503622,0.253158
+Canada,Women,60-64,0.058077,0.391896
+Canada,Women,65-69,0.180739,0.258550
+Canada,Women,70+,0.106243,0.163113
+Newfoundland and Labrador,Men,15-19,-0.189698,0.043744
+Newfoundland and Labrador,Men,20-24,-0.322116,-0.000341
+Newfoundland and Labrador,Men,25-29,-0.141437,0.044494
+Newfoundland and Labrador,Men,30-34,-0.147134,0.034570
+Newfoundland and Labrador,Men,35-39,-0.139392,0.012752
+Newfoundland and Labrador,Men,40-44,-0.875502,0.141837
+Newfoundland and Labrador,Men,45-49,-1.044454,0.098830
+Newfoundland and Labrador,Men,50-54,-1.040673,-0.012240
+Newfoundland and Labrador,Men,55-59,-0.508410,0.278394
+Newfoundland and Labrador,Men,60-64,0.025178,0.312579
+Newfoundland and Labrador,Men,65-69,0.268010,0.083414
+Newfoundland and Labrador,Men,70+,0.295589,0.222297
+Newfoundland and Labrador,Women,15-19,-0.236399,0.045003
+Newfoundland and Labrador,Women,20-24,-0.425555,0.294057
+Newfoundland and Labrador,Women,25-29,-0.305866,0.091801
+Newfoundland and Labrador,Women,30-34,-0.370264,0.086474
+Newfoundland and Labrador,Women,35-39,-0.034455,0.238142
+Newfoundland and Labrador,Women,40-44,-1.050096,0.285723
+Newfoundland and Labrador,Women,45-49,-0.987170,0.312920
+Newfoundland and Labrador,Women,50-54,-0.878526,0.431214
+Newfoundland and Labrador,Women,55-59,-0.341746,0.574079
+Newfoundland and Labrador,Women,60-64,0.056050,0.266599
+Newfoundland and Labrador,Women,65-69,0.167649,0.205318
+Newfoundland and Labrador,Women,70+,0.139685,0.210801
+Prince Edward Island,Men,15-19,-0.529758,-0.556021
+Prince Edward Island,Men,20-24,0.393372,0.164254
+Prince Edward Island,Men,25-29,1.808518,0.127081
+Prince Edward Island,Men,30-34,0.691199,-0.208258
+Prince Edward Island,Men,35-39,0.290580,-0.057254
+Prince Edward Island,Men,40-44,-0.788542,-0.008914
+Prince Edward Island,Men,45-49,-1.583648,0.033582
+Prince Edward Island,Men,50-54,-1.139076,0.169755
+Prince Edward Island,Men,55-59,-0.923095,0.067575
+Prince Edward Island,Men,60-64,-0.288057,0.198122
+Prince Edward Island,Men,65-69,0.235059,0.168386
+Prince Edward Island,Men,70+,0.346332,0.104884
+Prince Edward Island,Women,15-19,-0.436408,-0.473569
+Prince Edward Island,Women,20-24,0.210095,-0.074091
+Prince Edward Island,Women,25-29,1.288139,0.203612
+Prince Edward Island,Women,30-34,0.220603,-0.067314
+Prince Edward Island,Women,35-39,-0.181062,-0.098880
+Prince Edward Island,Women,40-44,-0.116271,0.100602
+Prince Edward Island,Women,45-49,-1.559098,0.215627
+Prince Edward Island,Women,50-54,-0.987789,0.067204
+Prince Edward Island,Women,55-59,-0.762880,0.070929
+Prince Edward Island,Women,60-64,-0.198793,0.660904
+Prince Edward Island,Women,65-69,0.171473,0.303420
+Prince Edward Island,Women,70+,0.140378,0.220077
+Nova Scotia,Men,15-19,-0.342497,-0.009135
+Nova Scotia,Men,20-24,-0.374851,0.062976
+Nova Scotia,Men,25-29,0.782088,0.093219
+Nova Scotia,Men,30-34,0.684723,-0.011986
+Nova Scotia,Men,35-39,0.111518,-0.060526
+Nova Scotia,Men,40-44,-0.005732,0.000212
+Nova Scotia,Men,45-49,-1.171549,0.095188
+Nova Scotia,Men,50-54,-1.273876,-0.057146
+Nova Scotia,Men,55-59,-0.753024,0.196752
+Nova Scotia,Men,60-64,-0.014067,0.341195
+Nova Scotia,Men,65-69,0.266929,0.278048
+Nova Scotia,Men,70+,0.298755,0.131802
+Nova Scotia,Women,15-19,-0.404682,-0.172998
+Nova Scotia,Women,20-24,-0.478074,-0.002979
+Nova Scotia,Women,25-29,0.401519,0.119571
+Nova Scotia,Women,30-34,0.395921,0.110255
+Nova Scotia,Women,35-39,0.187696,0.128355
+Nova Scotia,Women,40-44,-0.319440,0.139852
+Nova Scotia,Women,45-49,-1.542412,-0.119238
+Nova Scotia,Women,50-54,-0.955293,0.244550
+Nova Scotia,Women,55-59,-0.676821,0.243216
+Nova Scotia,Women,60-64,-0.005285,0.230338
+Nova Scotia,Women,65-69,0.179580,0.219045
+Nova Scotia,Women,70+,0.114357,0.219715
+New Brunswick,Men,15-19,-0.274687,-0.104339
+New Brunswick,Men,20-24,-0.304280,0.088671
+New Brunswick,Men,25-29,0.109900,0.059087
+New Brunswick,Men,30-34,0.152434,0.054574
+New Brunswick,Men,35-39,0.155037,0.001048
+New Brunswick,Men,40-44,-0.410167,-0.005027
+New Brunswick,Men,45-49,-1.014189,-0.059649
+New Brunswick,Men,50-54,-1.098543,0.114363
+New Brunswick,Men,55-59,-0.756843,0.223625
+New Brunswick,Men,60-64,-0.005592,0.452195
+New Brunswick,Men,65-69,0.285083,0.053470
+New Brunswick,Men,70+,0.314096,0.202804
+New Brunswick,Women,15-19,-0.245833,0.064676
+New Brunswick,Women,20-24,-0.302931,0.119820
+New Brunswick,Women,25-29,-0.016070,-0.035091
+New Brunswick,Women,30-34,0.088969,0.185390
+New Brunswick,Women,35-39,-0.127712,0.009858
+New Brunswick,Women,40-44,-0.163069,0.031060
+New Brunswick,Women,45-49,-1.275944,0.213785
+New Brunswick,Women,50-54,-0.884316,0.284338
+New Brunswick,Women,55-59,-0.695358,0.394599
+New Brunswick,Women,60-64,0.036912,0.495831
+New Brunswick,Women,65-69,0.182391,0.116642
+New Brunswick,Women,70+,0.116923,0.054410
+Quebec,Men,15-19,-0.187021,0.141312
+Quebec,Men,20-24,-0.333903,-0.025096
+Quebec,Men,25-29,-0.199151,0.089916
+Quebec,Men,30-34,0.000354,0.019815
+Quebec,Men,35-39,0.122657,0.040601
+Quebec,Men,40-44,0.135706,-0.031979
+Quebec,Men,45-49,-0.489405,0.116521
+Quebec,Men,50-54,-1.294169,0.120382
+Quebec,Men,55-59,-0.724608,0.333549
+Quebec,Men,60-64,0.082111,0.521481
+Quebec,Men,65-69,0.255647,0.319770
+Quebec,Men,70+,0.287453,0.070000
+Quebec,Women,15-19,-0.255861,-0.033305
+Quebec,Women,20-24,-0.444703,0.114841
+Quebec,Women,25-29,-0.329953,0.098697
+Quebec,Women,30-34,-0.153027,0.128341
+Quebec,Women,35-39,0.282452,0.148721
+Quebec,Women,40-44,-0.172147,0.185388
+Quebec,Women,45-49,-0.656960,0.179875
+Quebec,Women,50-54,-1.114588,0.269546
+Quebec,Women,55-59,-0.671514,0.538611
+Quebec,Women,60-64,0.016758,0.609056
+Quebec,Women,65-69,0.137820,0.493164
+Quebec,Women,70+,0.089853,0.168092
+Ontario,Men,15-19,-0.374027,-0.306776
+Ontario,Men,20-24,0.110233,-0.161322
+Ontario,Men,25-29,0.507166,0.038265
+Ontario,Men,30-34,0.944643,-0.008708
+Ontario,Men,35-39,0.533070,-0.011596
+Ontario,Men,40-44,-0.331840,0.014376
+Ontario,Men,45-49,-1.413856,0.022657
+Ontario,Men,50-54,-1.110163,-0.000559
+Ontario,Men,55-59,-0.488416,0.230916
+Ontario,Men,60-64,0.149239,0.221249
+Ontario,Men,65-69,0.277973,0.109810
+Ontario,Men,70+,0.227124,0.085201
+Ontario,Women,15-19,-0.405634,-0.317852
+Ontario,Women,20-24,-0.218198,0.089950
+Ontario,Women,25-29,0.077313,0.135407
+Ontario,Women,30-34,0.417089,0.179661
+Ontario,Women,35-39,0.233441,0.061620
+Ontario,Women,40-44,-0.498012,0.020456
+Ontario,Women,45-49,-1.116965,-0.030002
+Ontario,Women,50-54,-0.980455,0.171433
+Ontario,Women,55-59,-0.381160,0.174138
+Ontario,Women,60-64,0.104507,0.366361
+Ontario,Women,65-69,0.184123,0.181044
+Ontario,Women,70+,0.104056,0.120563
+Manitoba,Men,15-19,-0.332088,-0.273642
+Manitoba,Men,20-24,0.145032,-0.066919
+Manitoba,Men,25-29,1.059085,-0.021148
+Manitoba,Men,30-34,0.731979,-0.071959
+Manitoba,Men,35-39,0.310453,-0.107680
+Manitoba,Men,40-44,0.442736,0.028424
+Manitoba,Men,45-49,-0.834499,0.061673
+Manitoba,Men,50-54,-1.283845,-0.075513
+Manitoba,Men,55-59,-0.848083,0.032276
+Manitoba,Men,60-64,-0.049512,-0.103319
+Manitoba,Men,65-69,0.279421,-0.037921
+Manitoba,Men,70+,0.208883,-0.074433
+Manitoba,Women,15-19,-0.403934,-0.480682
+Manitoba,Women,20-24,-0.175364,0.069672
+Manitoba,Women,25-29,0.354424,0.174917
+Manitoba,Women,30-34,0.116835,-0.016457
+Manitoba,Women,35-39,0.133009,0.030087
+Manitoba,Women,40-44,0.174708,-0.060640
+Manitoba,Women,45-49,-0.777125,0.106497
+Manitoba,Women,50-54,-1.040215,0.040953
+Manitoba,Women,55-59,-0.627327,0.047567
+Manitoba,Women,60-64,-0.010765,0.046528
+Manitoba,Women,65-69,0.164582,0.126203
+Manitoba,Women,70+,0.064322,0.151396
+Saskatchewan,Men,15-19,-0.178536,-0.577850
+Saskatchewan,Men,20-24,-0.268199,-0.039836
+Saskatchewan,Men,25-29,-0.250882,-0.092066
+Saskatchewan,Men,30-34,0.039290,-0.074109
+Saskatchewan,Men,35-39,0.989610,-0.007010
+Saskatchewan,Men,40-44,0.535071,-0.045648
+Saskatchewan,Men,45-49,-0.808262,-0.017679
+Saskatchewan,Men,50-54,-0.967441,0.002609
+Saskatchewan,Men,55-59,-1.064365,0.064181
+Saskatchewan,Men,60-64,0.065244,-0.131136
+Saskatchewan,Men,65-69,0.475127,-0.157334
+Saskatchewan,Men,70+,0.273496,0.038652
+Saskatchewan,Women,15-19,-0.106494,-0.385419
+Saskatchewan,Women,20-24,-0.497318,0.100586
+Saskatchewan,Women,25-29,-0.486333,0.200596
+Saskatchewan,Women,30-34,0.110738,0.152277
+Saskatchewan,Women,35-39,0.734759,0.123634
+Saskatchewan,Women,40-44,0.808457,0.191506
+Saskatchewan,Women,45-49,-0.597769,0.048031
+Saskatchewan,Women,50-54,-0.994607,0.059720
+Saskatchewan,Women,55-59,-0.821822,0.042947
+Saskatchewan,Women,60-64,0.093905,0.027935
+Saskatchewan,Women,65-69,0.281686,-0.039873
+Saskatchewan,Women,70+,0.069279,0.139225
+Alberta,Men,15-19,-0.144946,-0.538509
+Alberta,Men,20-24,-0.465405,-0.363457
+Alberta,Men,25-29,-0.863760,-0.115895
+Alberta,Men,30-34,-0.226036,-0.083170
+Alberta,Men,35-39,0.581432,0.048767
+Alberta,Men,40-44,0.176226,-0.023251
+Alberta,Men,45-49,-0.872181,-0.061643
+Alberta,Men,50-54,-0.892528,0.046620
+Alberta,Men,55-59,-0.664856,0.065548
+Alberta,Men,60-64,0.193034,-0.004643
+Alberta,Men,65-69,0.466366,-0.148377
+Alberta,Men,70+,0.304290,-0.119105
+Alberta,Women,15-19,-0.151217,-0.387917
+Alberta,Women,20-24,-0.566506,0.049377
+Alberta,Women,25-29,-0.715313,0.397408
+Alberta,Women,30-34,-0.092301,0.265069
+Alberta,Women,35-39,0.474511,0.001402
+Alberta,Women,40-44,0.421811,0.110328
+Alberta,Women,45-49,-0.202639,0.023867
+Alberta,Women,50-54,-1.087809,0.125731
+Alberta,Women,55-59,-0.410754,-0.033780
+Alberta,Women,60-64,0.222928,-0.048684
+Alberta,Women,65-69,0.306127,-0.029944
+Alberta,Women,70+,0.127703,0.152762
+British Columbia,Men,15-19,-0.366937,-0.137172
+British Columbia,Men,20-24,-0.074091,-0.006594
+British Columbia,Men,25-29,-0.042300,0.014347
+British Columbia,Men,30-34,0.762738,0.041530
+British Columbia,Men,35-39,0.854474,0.043917
+British Columbia,Men,40-44,-0.166881,0.192886
+British Columbia,Men,45-49,-0.779062,-0.030709
+British Columbia,Men,50-54,-1.335820,-0.016245
+British Columbia,Men,55-59,-0.773982,0.247928
+British Columbia,Men,60-64,-0.184345,0.296315
+British Columbia,Men,65-69,0.186227,0.132104
+British Columbia,Men,70+,0.232460,0.269930
+British Columbia,Women,15-19,-0.310514,-0.324278
+British Columbia,Women,20-24,-0.237778,-0.226975
+British Columbia,Women,25-29,-0.143885,0.280880
+British Columbia,Women,30-34,0.565944,0.345518
+British Columbia,Women,35-39,0.408419,0.197408
+British Columbia,Women,40-44,-0.095183,0.212334
+British Columbia,Women,45-49,-0.784057,-0.117640
+British Columbia,Women,50-54,-1.122118,0.186192
+British Columbia,Women,55-59,-0.486908,0.276902
+British Columbia,Women,60-64,-0.051581,0.581563
+British Columbia,Women,65-69,0.173873,0.391955
+British Columbia,Women,70+,0.135389,0.272889

@@ -5,3 +5,8 @@ __pycache__/
 # full StatCan table (all provinces) is large; fetch with analysis/download_data.py
 data/raw/14100017.csv
 data/raw/*.zip
+data/raw/14100327.csv
+# single-province runs (python analysis/run.py --geo ...) stay on your computer
+output/*/
+!output/canada/
+!output/provinces/

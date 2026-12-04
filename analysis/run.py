@@ -9,6 +9,7 @@ Writes tables and three plain charts to output/<geo>/:
     summary.csv               headline numbers
     annual_contributions.csv  aging and participation effects for each year
     cumulative_by_group.csv   effects by sex and age group over the whole span
+    filled_values.csv         only for small provinces: values Statistics Canada suppressed, and how they were filled
     fig1_waterfall.png        start rate -> aging -> participation by group -> end rate
     fig2_participation_by_group.png
     fig3_annual_contributions.png
@@ -128,6 +129,15 @@ def main():
     if not a.no_charts:
         charts(r, out, a.start)
     print(summary.round(2).to_string(index=False))
+    if len(r.filled):
+        # small provinces only: see fill_suppressed in lfp.py
+        r.filled.to_csv(out / 'filled_values.csv', index=False)
+        print(f"\nNote: Statistics Canada suppressed a few small values for {a.geo}. Each was filled as the "
+              "total minus the other sex (listed in filled_values.csv):")
+        print(r.filled.to_string(index=False))
+    if r.rounding_gap > 0.02:
+        print(f"\nNote: published figures are rounded, so in the worst year the two effects miss the actual "
+              f"change by {r.rounding_gap:.2f} points. That's normal for a small province.")
     print(f"\nWritten to {out.relative_to(ROOT)}/")
 
 

@@ -1,0 +1,7 @@
+test,correlation,low_95,high_95
+Aging drag vs offset (the pattern on Chart 1),0.783491,0.303651,0.946302
+"Aging drag vs offset, after accounting for the 2011 older-worker (55-69) rate",-0.033319,-0.682350,0.645085
+"Aging drag vs offset, after accounting for the 2011 overall participation rate",0.389356,-0.370606,0.837041
+"Offset vs 2011 older-worker rate, after accounting for the aging drag",-0.854914,-0.968918,-0.441398
+Aging drag with own rates vs with Canada's rates,0.996049,0.982731,0.999101
+Rise in the 55+ population share vs 2011 older-worker rate,-0.749283,-0.936908,-0.226509
